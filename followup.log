@@ -1,0 +1,173 @@
+=== follow-up started 2026-12-29 15:08:08: search init long
+
+=== step: search   2026-12-29 15:08:08
+=== searching 16 recipes for transformer m, budget 100M token-gradients per full run
+=== follow-up started 2026-12-29 15:08:31: search init long
+
+=== step: search   2026-12-29 15:08:31
+=== searching 16 recipes for transformer m, budget 100M token-gradients per full run
+rung 0: 16 recipes at budget 6,250,000; best 2.6946 (sampled-15)
+rung 1: 8 recipes at budget 12,500,000; best 2.2495 (sampled-15)
+rung 2: 4 recipes at budget 25,000,000; best 1.9927 (sampled-11)
+rung 3: 2 recipes at budget 50,000,000; best 1.7403 (sampled-11)
+rung 4: 1 recipes at budget 100,000,000; best 1.6199 (sampled-11)
+search done in 14.0 min; winner sampled-11: {'lr': (0.001, 0.0019672132444558724), 'weight_decay': (0.1, 0.0), 'batch_size': (64, 32), 'schedule': ('cosine', 'constant'), 'warmup': (0.02, 0.05), 'sam_rho': (0.0, 0.05), 'averaging': ('none', 'ema')}
+confirm seed 0: val 1.620 test 1.598 bits/byte
+confirm seed 1: val 1.622 test 1.599 bits/byte
+wrote results_gpu/search_transformer_m.json
+=== searching 16 recipes for lstm m, budget 100M token-gradients per full run
+rung 0: 16 recipes at budget 6,250,000; best 2.1268 (sampled-03)
+rung 1: 8 recipes at budget 12,500,000; best 1.9922 (sampled-03)
+rung 2: 4 recipes at budget 25,000,000; best 1.8803 (sampled-11)
+rung 3: 2 recipes at budget 50,000,000; best 1.7807 (sampled-11)
+rung 4: 1 recipes at budget 100,000,000; best 1.7113 (sampled-11)
+search done in 18.5 min; winner sampled-11: {'lr': (0.001, 0.0019672132444558724), 'weight_decay': (0.1, 0.0), 'batch_size': (64, 32), 'schedule': ('cosine', 'constant'), 'warmup': (0.02, 0.05), 'sam_rho': (0.0, 0.05), 'averaging': ('none', 'ema')}
+confirm seed 0: val 1.711 test 1.711 bits/byte
+confirm seed 1: val 1.711 test 1.710 bits/byte
+wrote results_gpu/search_lstm_m.json
+=== searching 16 recipes for tcn m, budget 100M token-gradients per full run
+rung 0: 16 recipes at budget 6,250,000; best 2.3068 (sampled-15)
+rung 1: 8 recipes at budget 12,500,000; best 2.1583 (sampled-00)
+rung 2: 4 recipes at budget 25,000,000; best 2.0244 (sampled-00)
+rung 3: 2 recipes at budget 50,000,000; best 1.9201 (sampled-11)
+rung 4: 1 recipes at budget 100,000,000; best 1.8287 (sampled-11)
+search done in 18.9 min; winner sampled-11: {'lr': (0.001, 0.0019672132444558724), 'weight_decay': (0.1, 0.0), 'batch_size': (64, 32), 'schedule': ('cosine', 'constant'), 'warmup': (0.02, 0.05), 'sam_rho': (0.0, 0.05), 'averaging': ('none', 'ema')}
+confirm seed 0: val 1.829 test 1.824 bits/byte
+confirm seed 1: val 1.830 test 1.823 bits/byte
+wrote results_gpu/search_tcn_m.json
+
+=== step: init   2026-12-29 16:34:39
+24 runs in ['init']; 0 already in results_gpu/runs.jsonl; 24 to do
+torch: 2.16.0+cu132 | device: cuda | gpu: NVIDIA RTX PRO 4000 Blackwell SFF Edition | vram_gb: 23.4 | capability: 12.0 | cuda: 13.2
+corpus enwik8: 90,000,000 training bytes, 5,000,000 validation, 5,000,000 test
+[1/24] lstm m base budget 100.00M seed 0   about 0.0 h left (+24 runs not yet timed)
+    val 1.733  test 1.729 bits/byte   6104 steps   310,360 tokens/s   331s
+[2/24] lstm m base budget 100.00M seed 1   about 1.0 h left (+12 runs not yet timed)
+    val 1.733  test 1.729 bits/byte   6104 steps   309,300 tokens/s   330s
+[3/24] lstm m lr3e-3 budget 100.00M seed 0   about 0.9 h left (+12 runs not yet timed)
+    val 1.632  test 1.637 bits/byte   6104 steps   309,214 tokens/s   330s
+[4/24] lstm m lr3e-3 budget 100.00M seed 1   about 0.8 h left (+12 runs not yet timed)
+    val 1.631  test 1.634 bits/byte   6104 steps   309,268 tokens/s   331s
+[5/24] lstm m lr3e-4 budget 100.00M seed 0   about 0.7 h left (+12 runs not yet timed)
+    val 2.008  test 1.988 bits/byte   6104 steps   309,758 tokens/s   330s
+[6/24] lstm m lr3e-4 budget 100.00M seed 1   about 0.6 h left (+12 runs not yet timed)
+    val 2.011  test 1.993 bits/byte   6104 steps   309,319 tokens/s   330s
+[7/24] lstm m constant budget 100.00M seed 0   about 0.5 h left (+12 runs not yet timed)
+    val 1.722  test 1.721 bits/byte   6104 steps   309,107 tokens/s   331s
+[8/24] lstm m constant budget 100.00M seed 1   about 0.4 h left (+12 runs not yet timed)
+    val 1.721  test 1.724 bits/byte   6104 steps   308,670 tokens/s   331s
+[9/24] lstm m nowd budget 100.00M seed 0   about 0.4 h left (+12 runs not yet timed)
+    val 1.726  test 1.722 bits/byte   6104 steps   310,034 tokens/s   330s
+[10/24] lstm m nowd budget 100.00M seed 1   about 0.3 h left (+12 runs not yet timed)
+    val 1.726  test 1.723 bits/byte   6104 steps   308,441 tokens/s   331s
+[11/24] lstm m sgd budget 100.00M seed 0   about 0.2 h left (+12 runs not yet timed)
+    val 2.606  test 2.586 bits/byte   6104 steps   310,194 tokens/s   329s
+[12/24] lstm m sgd budget 100.00M seed 1   about 0.1 h left (+12 runs not yet timed)
+    val 2.601  test 2.584 bits/byte   6104 steps   310,700 tokens/s   329s
+[13/24] tcn m base budget 100.00M seed 0   about 0.0 h left (+12 runs not yet timed)
+    val 1.811  test 1.806 bits/byte   6104 steps   269,089 tokens/s   384s
+[14/24] tcn m base budget 100.00M seed 1   about 1.1 h left
+    val 1.812  test 1.809 bits/byte   6104 steps   268,385 tokens/s   384s
+[15/24] tcn m lr3e-3 budget 100.00M seed 0   about 1.0 h left
+    val 1.770  test 1.767 bits/byte   6104 steps   267,744 tokens/s   382s
+[16/24] tcn m lr3e-3 budget 100.00M seed 1   about 0.9 h left
+    val 1.772  test 1.769 bits/byte   6104 steps   267,466 tokens/s   383s
+[17/24] tcn m lr3e-4 budget 100.00M seed 0   about 0.8 h left
+    val 1.906  test 1.897 bits/byte   6104 steps   266,310 tokens/s   385s
+[18/24] tcn m lr3e-4 budget 100.00M seed 1   about 0.7 h left
+    val 1.903  test 1.894 bits/byte   6104 steps   270,728 tokens/s   383s
+[19/24] tcn m constant budget 100.00M seed 0   about 0.6 h left
+    val 1.867  test 1.859 bits/byte   6104 steps   268,328 tokens/s   382s
+[20/24] tcn m constant budget 100.00M seed 1   about 0.5 h left
+    val 1.863  test 1.862 bits/byte   6104 steps   267,368 tokens/s   384s
+[21/24] tcn m nowd budget 100.00M seed 0   about 0.4 h left
+    val 1.818  test 1.815 bits/byte   6104 steps   269,871 tokens/s   382s
+[22/24] tcn m nowd budget 100.00M seed 1   about 0.3 h left
+    val 1.821  test 1.814 bits/byte   6104 steps   266,903 tokens/s   384s
+[23/24] tcn m sgd budget 100.00M seed 0   about 0.2 h left
+    val 1.906  test 1.901 bits/byte   6104 steps   269,592 tokens/s   380s
+[24/24] tcn m sgd budget 100.00M seed 1   about 0.1 h left
+    val 1.907  test 1.899 bits/byte   6104 steps   274,505 tokens/s   378s
+done in 2.38 h; 0 runs failed. Next: python scripts/gpu/make_lm_report.py --out results_gpu
+
+=== step: long   2026-12-29 18:57:16
+36 runs in ['long']; 0 already in results_gpu/runs.jsonl; 36 to do
+torch: 2.16.0+cu132 | device: cuda | gpu: NVIDIA RTX PRO 4000 Blackwell SFF Edition | vram_gb: 23.4 | capability: 12.0 | cuda: 13.2
+corpus enwik8: 90,000,000 training bytes, 5,000,000 validation, 5,000,000 test
+[1/36] transformer s base budget 400.00M seed 0   about 0.0 h left (+36 runs not yet timed)
+    val 1.601  test 1.589 bits/byte   24415 steps   907,323 tokens/s   443s
+[2/36] transformer s base budget 400.00M seed 1   about 1.3 h left (+24 runs not yet timed)
+    val 1.593  test 1.579 bits/byte   24415 steps   913,842 tokens/s   442s
+[3/36] transformer s lr3e-3 budget 400.00M seed 0   about 1.2 h left (+24 runs not yet timed)
+    val 1.550  test 1.538 bits/byte   24415 steps   908,689 tokens/s   444s
+[4/36] transformer s lr3e-3 budget 400.00M seed 1   about 1.1 h left (+24 runs not yet timed)
+    val 1.542  test 1.528 bits/byte   24415 steps   902,845 tokens/s   444s
+[5/36] transformer s lr3e-4 budget 400.00M seed 0   about 1.0 h left (+24 runs not yet timed)
+    val 1.661  test 1.645 bits/byte   24415 steps   909,653 tokens/s   442s
+[6/36] transformer s lr3e-4 budget 400.00M seed 1   about 0.9 h left (+24 runs not yet timed)
+    val 1.669  test 1.654 bits/byte   24415 steps   915,682 tokens/s   440s
+[7/36] transformer s constant budget 400.00M seed 0   about 0.7 h left (+24 runs not yet timed)
+    val 1.664  test 1.650 bits/byte   24415 steps   915,263 tokens/s   439s
+[8/36] transformer s constant budget 400.00M seed 1   about 0.6 h left (+24 runs not yet timed)
+    val 1.666  test 1.650 bits/byte   24415 steps   908,926 tokens/s   441s
+[9/36] transformer s nowd budget 400.00M seed 0   about 0.5 h left (+24 runs not yet timed)
+    val 1.608  test 1.596 bits/byte   24415 steps   913,265 tokens/s   440s
+[10/36] transformer s nowd budget 400.00M seed 1   about 0.4 h left (+24 runs not yet timed)
+    val 1.609  test 1.594 bits/byte   24415 steps   913,541 tokens/s   441s
+[11/36] transformer s sgd budget 400.00M seed 0   about 0.2 h left (+24 runs not yet timed)
+    val 1.666  test 1.653 bits/byte   24415 steps   929,166 tokens/s   433s
+[12/36] transformer s sgd budget 400.00M seed 1   about 0.1 h left (+24 runs not yet timed)
+    val 1.719  test 1.723 bits/byte   24415 steps   929,412 tokens/s   433s
+[13/36] lstm s base budget 400.00M seed 0   about 0.0 h left (+24 runs not yet timed)
+    val 1.734  test 1.733 bits/byte   24415 steps   917,370 tokens/s   439s
+[14/36] lstm s base budget 400.00M seed 1   about 1.3 h left (+12 runs not yet timed)
+    val 1.733  test 1.736 bits/byte   24415 steps   916,683 tokens/s   438s
+[15/36] lstm s lr3e-3 budget 400.00M seed 0   about 1.2 h left (+12 runs not yet timed)
+    val 1.680  test 1.681 bits/byte   24415 steps   918,715 tokens/s   438s
+[16/36] lstm s lr3e-3 budget 400.00M seed 1   about 1.1 h left (+12 runs not yet timed)
+    val 1.679  test 1.686 bits/byte   24415 steps   921,071 tokens/s   438s
+[17/36] lstm s lr3e-4 budget 400.00M seed 0   about 1.0 h left (+12 runs not yet timed)
+    val 1.865  test 1.849 bits/byte   24415 steps   918,549 tokens/s   438s
+[18/36] lstm s lr3e-4 budget 400.00M seed 1   about 0.8 h left (+12 runs not yet timed)
+    val 1.861  test 1.851 bits/byte   24415 steps   920,503 tokens/s   438s
+[19/36] lstm s constant budget 400.00M seed 0   about 0.7 h left (+12 runs not yet timed)
+    val 1.746  test 1.747 bits/byte   24415 steps   924,109 tokens/s   436s
+[20/36] lstm s constant budget 400.00M seed 1   about 0.6 h left (+12 runs not yet timed)
+    val 1.749  test 1.752 bits/byte   24415 steps   925,667 tokens/s   435s
+[21/36] lstm s nowd budget 400.00M seed 0   about 0.5 h left (+12 runs not yet timed)
+    val 1.717  test 1.719 bits/byte   24415 steps   928,707 tokens/s   434s
+[22/36] lstm s nowd budget 400.00M seed 1   about 0.4 h left (+12 runs not yet timed)
+    val 1.720  test 1.724 bits/byte   24415 steps   920,171 tokens/s   436s
+[23/36] lstm s sgd budget 400.00M seed 0   about 0.2 h left (+12 runs not yet timed)
+    val 1.898  test 1.886 bits/byte   24415 steps   931,244 tokens/s   432s
+[24/36] lstm s sgd budget 400.00M seed 1   about 0.1 h left (+12 runs not yet timed)
+    val 1.899  test 1.891 bits/byte   24415 steps   933,174 tokens/s   433s
+[25/36] tcn s base budget 400.00M seed 0   about 0.0 h left (+12 runs not yet timed)
+    val 1.805  test 1.804 bits/byte   24415 steps   556,912 tokens/s   725s
+[26/36] tcn s base budget 400.00M seed 1   about 2.2 h left
+    val 1.807  test 1.802 bits/byte   24415 steps   556,942 tokens/s   724s
+[27/36] tcn s lr3e-3 budget 400.00M seed 0   about 2.0 h left
+    val 1.782  test 1.780 bits/byte   24415 steps   554,725 tokens/s   726s
+[28/36] tcn s lr3e-3 budget 400.00M seed 1   about 1.8 h left
+    val 1.784  test 1.785 bits/byte   24415 steps   554,844 tokens/s   727s
+[29/36] tcn s lr3e-4 budget 400.00M seed 0   about 1.6 h left
+    val 1.887  test 1.883 bits/byte   24415 steps   557,247 tokens/s   725s
+[30/36] tcn s lr3e-4 budget 400.00M seed 1   about 1.4 h left
+    val 1.887  test 1.881 bits/byte   24415 steps   553,920 tokens/s   725s
+[31/36] tcn s constant budget 400.00M seed 0   about 1.2 h left
+    val 1.881  test 1.883 bits/byte   24415 steps   557,768 tokens/s   726s
+[32/36] tcn s constant budget 400.00M seed 1   about 1.0 h left
+    val 1.876  test 1.869 bits/byte   24415 steps   555,113 tokens/s   726s
+[33/36] tcn s nowd budget 400.00M seed 0   about 0.8 h left
+    val 1.826  test 1.822 bits/byte   24415 steps   556,584 tokens/s   725s
+[34/36] tcn s nowd budget 400.00M seed 1   about 0.6 h left
+    val 1.826  test 1.821 bits/byte   24415 steps   556,306 tokens/s   724s
+[35/36] tcn s sgd budget 400.00M seed 0   about 0.4 h left
+    val 1.879  test 1.870 bits/byte   24415 steps   567,786 tokens/s   714s
+[36/36] tcn s sgd budget 400.00M seed 1   about 0.2 h left
+    val 1.876  test 1.867 bits/byte   24415 steps   562,749 tokens/s   714s
+done in 5.33 h; 0 runs failed. Next: python scripts/gpu/make_lm_report.py --out results_gpu
+
+=== report   2026-12-30 00:17:16
+wrote results_gpu/LM_RESULTS.md (8 complete grids from 330 runs)
+=== follow-up finished 2026-12-30 00:17:18; results in results_gpu/LM_RESULTS.md

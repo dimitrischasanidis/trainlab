@@ -1,0 +1,34 @@
+[
+ {
+  "arch": "transformer",
+  "recipe": "plain",
+  "errors_on_all_inputs": 0,
+  "inputs": 2809,
+  "budget_used": 448000.0,
+  "parameters": 107392
+ },
+ {
+  "arch": "transformer-1l",
+  "recipe": "plain",
+  "errors_on_all_inputs": 0,
+  "inputs": 2809,
+  "budget_used": 448000.0,
+  "parameters": 104280
+ },
+ {
+  "arch": "mlp",
+  "recipe": "plain",
+  "errors_on_all_inputs": 0,
+  "inputs": 2809,
+  "budget_used": 128000.0,
+  "parameters": 105575
+ },
+ {
+  "arch": "gru",
+  "recipe": "plain",
+  "errors_on_all_inputs": 0,
+  "inputs": 2809,
+  "budget_used": 224000.0,
+  "parameters": 106731
+ }
+]

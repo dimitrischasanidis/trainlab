@@ -1,0 +1,30 @@
+{
+ "p": 53,
+ "model": {
+  "d_model": 64,
+  "n_layer": 2,
+  "n_head": 4
+ },
+ "freqs": [
+  2,
+  12,
+  21,
+  26
+ ],
+ "margin": 2.3826329070328214,
+ "eps": 0.1,
+ "logit_error_bound": 0.0754247233265651,
+ "measured_logit_deviation": 0.006625562906265259,
+ "check": {
+  "inputs": 2809,
+  "errors": 0,
+  "accuracy": 1.0,
+  "min_logit_gap": 22.3006591796875,
+  "max_loss": 0.0
+ },
+ "nonzero_parameters": 2316,
+ "parameters": 107392,
+ "weight_norm": 360.9821472167969,
+ "init_weight_norm": 19.034141540527344,
+ "distance_from_init_seed0": 360.5776062011719
+}

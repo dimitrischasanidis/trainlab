@@ -1,0 +1,274 @@
+{
+ "task": "mod53-add-train0.5-noise0.1",
+ "arch": "mlp",
+ "n_recipes": 16,
+ "max_budget": 768000,
+ "total_spent": 2305825.333333302,
+ "predicted_spent": 2304000.0,
+ "rungs": [
+  {
+   "rung": 0,
+   "budget_each": 48000.0,
+   "scores": [
+    [
+     "sampled-11",
+     0.02142857201397419
+    ],
+    [
+     "sampled-00",
+     0.0
+    ],
+    [
+     "sampled-01",
+     0.0
+    ],
+    [
+     "sampled-02",
+     0.0
+    ],
+    [
+     "sampled-03",
+     0.0
+    ],
+    [
+     "sampled-04",
+     0.0
+    ],
+    [
+     "sampled-05",
+     0.0
+    ],
+    [
+     "sampled-06",
+     0.0
+    ],
+    [
+     "sampled-07",
+     0.0
+    ],
+    [
+     "sampled-08",
+     0.0
+    ],
+    [
+     "sampled-09",
+     0.0
+    ],
+    [
+     "sampled-10",
+     0.0
+    ],
+    [
+     "sampled-12",
+     0.0
+    ],
+    [
+     "sampled-13",
+     0.0
+    ],
+    [
+     "sampled-14",
+     0.0
+    ],
+    [
+     "sampled-15",
+     0.0
+    ]
+   ],
+   "kept": [
+    "sampled-11",
+    "sampled-00",
+    "sampled-01",
+    "sampled-02",
+    "sampled-03",
+    "sampled-04",
+    "sampled-05",
+    "sampled-06"
+   ]
+  },
+  {
+   "rung": 1,
+   "budget_each": 96000.0,
+   "scores": [
+    [
+     "sampled-01",
+     0.03214285895228386
+    ],
+    [
+     "sampled-11",
+     0.010714286006987095
+    ],
+    [
+     "sampled-00",
+     0.0035714285913854837
+    ],
+    [
+     "sampled-02",
+     0.0
+    ],
+    [
+     "sampled-03",
+     0.0
+    ],
+    [
+     "sampled-04",
+     0.0
+    ],
+    [
+     "sampled-05",
+     0.0
+    ],
+    [
+     "sampled-06",
+     0.0
+    ]
+   ],
+   "kept": [
+    "sampled-01",
+    "sampled-11",
+    "sampled-00",
+    "sampled-02"
+   ]
+  },
+  {
+   "rung": 2,
+   "budget_each": 192000.0,
+   "scores": [
+    [
+     "sampled-01",
+     0.6678571701049805
+    ],
+    [
+     "sampled-11",
+     0.0071428571827709675
+    ],
+    [
+     "sampled-00",
+     0.0071428571827709675
+    ],
+    [
+     "sampled-02",
+     0.0
+    ]
+   ],
+   "kept": [
+    "sampled-01",
+    "sampled-11"
+   ]
+  },
+  {
+   "rung": 3,
+   "budget_each": 384000.0,
+   "scores": [
+    [
+     "sampled-01",
+     0.8107143044471741
+    ],
+    [
+     "sampled-11",
+     0.0
+    ]
+   ],
+   "kept": [
+    "sampled-01"
+   ]
+  },
+  {
+   "rung": 4,
+   "budget_each": 768000.0,
+   "scores": [
+    [
+     "sampled-01",
+     0.8214285969734192
+    ]
+   ],
+   "kept": [
+    "sampled-01"
+   ]
+  }
+ ],
+ "winner": {
+  "name": "sampled-01",
+  "optimizer": "adamw",
+  "lr": 0.002623144750416801,
+  "weight_decay": 1.239805114030335,
+  "momentum": 0.9,
+  "betas": [
+   0.9,
+   0.98
+  ],
+  "batch_size": 128,
+  "grad_clip": 0.0,
+  "schedule": "cosine",
+  "warmup": 0.0,
+  "label_smoothing": 0.0,
+  "sam_rho": 0.0,
+  "distill_alpha": 0.5,
+  "distill_tau": 2.0,
+  "distill_ema": 0.99,
+  "sampler": "uniform",
+  "uniform_mix": 0.3,
+  "curriculum_start": 0.3,
+  "curriculum_full_at": 0.5,
+  "averaging": "ema",
+  "ema_decay": 0.999,
+  "tail_start": 0.75,
+  "hypergrad": 0.02
+ },
+ "winner_diff_from_plain": {
+  "lr": [
+   0.001,
+   0.002623144750416801
+  ],
+  "weight_decay": [
+   0.0,
+   1.239805114030335
+  ],
+  "batch_size": [
+   256,
+   128
+  ],
+  "schedule": [
+   "constant",
+   "cosine"
+  ],
+  "distill_alpha": [
+   0.0,
+   0.5
+  ],
+  "averaging": [
+   "none",
+   "ema"
+  ],
+  "hypergrad": [
+   0.0,
+   0.02
+  ]
+ },
+ "search_run_final": {
+  "budget": 768170.666666635,
+  "step": 4501,
+  "lr": 0.0,
+  "noisy_share_sampled": 0.09963410908686958,
+  "train_loss": 0.034693729132413864,
+  "train_acc": 1.0,
+  "train_clean_acc": 0.9002848863601685,
+  "noise_memorised": 1.0,
+  "val_loss": 1.304186463356018,
+  "val_acc": 0.8214285969734192,
+  "test_loss": 0.408743292093277,
+  "test_acc": 0.9057777523994446
+ },
+ "confirm": {
+  "seeds": [
+   0,
+   1,
+   2
+  ],
+  "test_acc": [
+   0.9057777523994446,
+   0.8693333268165588,
+   0.9128888845443726
+  ]
+ }
+}

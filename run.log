@@ -1,0 +1,555 @@
+18 runs in ['smoke']; 0 already in results_gpu/runs.jsonl; 18 to do
+torch: 2.16.0+cu132 | device: cuda | gpu: NVIDIA RTX PRO 4000 Blackwell SFF Edition | vram_gb: 23.4 | capability: 12.0 | cuda: 13.2
+downloading http://mattmahoney.net/dc/enwik8.zip
+       1.0 MB of 36.4
+corpus enwik8: 90,000,000 training bytes, 5,000,000 validation, 5,000,000 test
+[1/18] transformer xs base budget 2.00M seed 0   about 0.0 h left (+18 runs not yet timed)
+    val 3.941  test 3.972 bits/byte   245 steps   2,451,023 tokens/s   1s
+[2/18] transformer xs sgd budget 2.00M seed 0   about 0.0 h left (+12 runs not yet timed)
+    val 3.993  test 4.038 bits/byte   245 steps   3,135,161 tokens/s   1s
+[3/18] transformer xs sam budget 2.00M seed 0   about 0.0 h left (+12 runs not yet timed)
+    val 4.448  test 4.508 bits/byte   123 steps   2,753,776 tokens/s   1s
+[4/18] transformer xs ema budget 2.00M seed 0   about 0.0 h left (+12 runs not yet timed)
+    val 3.945  test 3.977 bits/byte   245 steps   2,206,319 tokens/s   1s
+[5/18] transformer xs distill budget 2.00M seed 0   about 0.0 h left (+12 runs not yet timed)
+    val 4.378  test 4.430 bits/byte   184 steps   2,615,278 tokens/s   1s
+[6/18] transformer xs hypergrad budget 2.00M seed 0   about 0.0 h left (+12 runs not yet timed)
+    val 4.027  test 4.066 bits/byte   245 steps   1,847,794 tokens/s   1s
+[7/18] lstm xs base budget 2.00M seed 0   about 0.0 h left (+12 runs not yet timed)
+    val 3.476  test 3.509 bits/byte   245 steps   4,827,844 tokens/s   1s
+[8/18] lstm xs sgd budget 2.00M seed 0   about 0.0 h left (+6 runs not yet timed)
+    val 3.703  test 3.748 bits/byte   245 steps   5,322,858 tokens/s   1s
+[9/18] lstm xs sam budget 2.00M seed 0   about 0.0 h left (+6 runs not yet timed)
+    val 4.086  test 4.152 bits/byte   123 steps   5,361,470 tokens/s   1s
+[10/18] lstm xs ema budget 2.00M seed 0   about 0.0 h left (+6 runs not yet timed)
+    val 3.481  test 3.515 bits/byte   245 steps   4,613,806 tokens/s   1s
+[11/18] lstm xs distill budget 2.00M seed 0   about 0.0 h left (+6 runs not yet timed)
+    val 4.030  test 4.076 bits/byte   184 steps   4,867,753 tokens/s   1s
+[12/18] lstm xs hypergrad budget 2.00M seed 0   about 0.0 h left (+6 runs not yet timed)
+    val 3.448  test 3.479 bits/byte   245 steps   3,399,848 tokens/s   1s
+[13/18] tcn xs base budget 2.00M seed 0   about 0.0 h left (+6 runs not yet timed)
+    val 3.725  test 3.772 bits/byte   245 steps   1,357,107 tokens/s   4s
+[14/18] tcn xs sgd budget 2.00M seed 0   about 0.0 h left
+    val 3.678  test 3.720 bits/byte   245 steps   1,630,698 tokens/s   3s
+[15/18] tcn xs sam budget 2.00M seed 0   about 0.0 h left
+    val 4.602  test 4.667 bits/byte   123 steps   1,532,105 tokens/s   3s
+[16/18] tcn xs ema budget 2.00M seed 0   about 0.0 h left
+    val 3.734  test 3.782 bits/byte   245 steps   1,281,617 tokens/s   3s
+[17/18] tcn xs distill budget 2.00M seed 0   about 0.0 h left
+    val 4.437  test 4.493 bits/byte   184 steps   1,417,918 tokens/s   3s
+[18/18] tcn xs hypergrad budget 2.00M seed 0   about 0.0 h left
+    val 3.641  test 3.684 bits/byte   245 steps   1,070,247 tokens/s   3s
+done in 0.01 h; 0 runs failed. Next: python scripts/gpu/make_lm_report.py --out results_gpu
+72 runs in ['core']; 0 already in results_gpu/runs.jsonl; 72 to do
+torch: 2.16.0+cu132 | device: cuda | gpu: NVIDIA RTX PRO 4000 Blackwell SFF Edition | vram_gb: 23.4 | capability: 12.0 | cuda: 13.2
+corpus enwik8: 90,000,000 training bytes, 5,000,000 validation, 5,000,000 test
+[1/72] transformer m base budget 100.00M seed 0   about 0.0 h left (+72 runs not yet timed)
+    val 1.578  test 1.561 bits/byte   6104 steps   372,935 tokens/s   256s
+[2/72] transformer m base budget 100.00M seed 1   about 1.7 h left (+48 runs not yet timed)
+    val 1.585  test 1.567 bits/byte   6104 steps   365,379 tokens/s   279s
+[3/72] transformer m lr3e-3 budget 100.00M seed 0   about 1.7 h left (+48 runs not yet timed)
+    val 1.531  test 1.511 bits/byte   6104 steps   365,058 tokens/s   280s
+[4/72] transformer m lr3e-3 budget 100.00M seed 1   about 1.6 h left (+48 runs not yet timed)
+    val 1.533  test 1.517 bits/byte   6104 steps   361,235 tokens/s   281s
+[5/72] transformer m lr3e-4 budget 100.00M seed 0   about 1.5 h left (+48 runs not yet timed)
+    val 1.708  test 1.694 bits/byte   6104 steps   365,058 tokens/s   279s
+[6/72] transformer m lr3e-4 budget 100.00M seed 1   about 1.4 h left (+48 runs not yet timed)
+    val 1.712  test 1.697 bits/byte   6104 steps   367,155 tokens/s   279s
+[7/72] transformer m constant budget 100.00M seed 0   about 1.4 h left (+48 runs not yet timed)
+    val 1.719  test 1.699 bits/byte   6104 steps   364,186 tokens/s   281s
+[8/72] transformer m constant budget 100.00M seed 1   about 1.3 h left (+48 runs not yet timed)
+    val 1.689  test 1.674 bits/byte   6104 steps   364,316 tokens/s   281s
+[9/72] transformer m nowd budget 100.00M seed 0   about 1.2 h left (+48 runs not yet timed)
+    val 1.583  test 1.567 bits/byte   6104 steps   366,204 tokens/s   279s
+[10/72] transformer m nowd budget 100.00M seed 1   about 1.1 h left (+48 runs not yet timed)
+    val 1.585  test 1.571 bits/byte   6104 steps   367,587 tokens/s   278s
+[11/72] transformer m wd1 budget 100.00M seed 0   about 1.1 h left (+48 runs not yet timed)
+    val 1.592  test 1.573 bits/byte   6104 steps   366,325 tokens/s   280s
+[12/72] transformer m wd1 budget 100.00M seed 1   about 1.0 h left (+48 runs not yet timed)
+    val 1.602  test 1.582 bits/byte   6104 steps   364,383 tokens/s   281s
+[13/72] transformer m sgd budget 100.00M seed 0   about 0.9 h left (+48 runs not yet timed)
+    val 1.879  test 1.869 bits/byte   6104 steps   370,272 tokens/s   276s
+[14/72] transformer m sgd budget 100.00M seed 1   about 0.8 h left (+48 runs not yet timed)
+    val 1.882  test 1.867 bits/byte   6104 steps   372,405 tokens/s   276s
+[15/72] transformer m smooth budget 100.00M seed 0   about 0.7 h left (+48 runs not yet timed)
+    val 1.714  test 1.702 bits/byte   6104 steps   365,026 tokens/s   281s
+[16/72] transformer m smooth budget 100.00M seed 1   about 0.7 h left (+48 runs not yet timed)
+    val 1.719  test 1.706 bits/byte   6104 steps   362,915 tokens/s   281s
+[17/72] transformer m ema budget 100.00M seed 0   about 0.6 h left (+48 runs not yet timed)
+    val 1.577  test 1.564 bits/byte   6104 steps   360,897 tokens/s   282s
+[18/72] transformer m ema budget 100.00M seed 1   about 0.5 h left (+48 runs not yet timed)
+    val 1.585  test 1.566 bits/byte   6104 steps   362,386 tokens/s   282s
+[19/72] transformer m sam budget 100.00M seed 0   about 0.5 h left (+48 runs not yet timed)
+    val 1.724  test 1.702 bits/byte   3052 steps   368,511 tokens/s   277s
+[20/72] transformer m sam budget 100.00M seed 1   about 0.4 h left (+48 runs not yet timed)
+    val 1.726  test 1.706 bits/byte   3052 steps   370,119 tokens/s   277s
+[21/72] transformer m distill budget 100.00M seed 0   about 0.3 h left (+48 runs not yet timed)
+    val 1.636  test 1.623 bits/byte   4578 steps   367,738 tokens/s   279s
+[22/72] transformer m distill budget 100.00M seed 1   about 0.2 h left (+48 runs not yet timed)
+    val 1.644  test 1.629 bits/byte   4578 steps   371,099 tokens/s   278s
+[23/72] transformer m hypergrad budget 100.00M seed 0   about 0.1 h left (+48 runs not yet timed)
+    val 1.813  test 1.802 bits/byte   6104 steps   349,870 tokens/s   292s
+[24/72] transformer m hypergrad budget 100.00M seed 1   about 0.1 h left (+48 runs not yet timed)
+    val 1.812  test 1.799 bits/byte   6104 steps   348,773 tokens/s   291s
+[25/72] lstm m base budget 100.00M seed 0   about 0.0 h left (+48 runs not yet timed)
+    val 1.693  test 1.698 bits/byte   6104 steps   311,328 tokens/s   330s
+[26/72] lstm m base budget 100.00M seed 1   about 2.1 h left (+24 runs not yet timed)
+    val 1.700  test 1.697 bits/byte   6104 steps   310,509 tokens/s   329s
+[27/72] lstm m lr3e-3 budget 100.00M seed 0   about 2.0 h left (+24 runs not yet timed)
+    val 1.630  test 1.635 bits/byte   6104 steps   309,160 tokens/s   331s
+[28/72] lstm m lr3e-3 budget 100.00M seed 1   about 1.9 h left (+24 runs not yet timed)
+    val 1.633  test 1.637 bits/byte   6104 steps   307,614 tokens/s   332s
+[29/72] lstm m lr3e-4 budget 100.00M seed 0   about 1.8 h left (+24 runs not yet timed)
+    val 1.860  test 1.848 bits/byte   6104 steps   310,505 tokens/s   332s
+[30/72] lstm m lr3e-4 budget 100.00M seed 1   about 1.7 h left (+24 runs not yet timed)
+    val 1.863  test 1.848 bits/byte   6104 steps   308,145 tokens/s   331s
+[31/72] lstm m constant budget 100.00M seed 0   about 1.6 h left (+24 runs not yet timed)
+    val 1.709  test 1.712 bits/byte   6104 steps   310,542 tokens/s   331s
+[32/72] lstm m constant budget 100.00M seed 1   about 1.5 h left (+24 runs not yet timed)
+    val 1.704  test 1.706 bits/byte   6104 steps   311,659 tokens/s   328s
+[33/72] lstm m nowd budget 100.00M seed 0   about 1.4 h left (+24 runs not yet timed)
+    val 1.690  test 1.699 bits/byte   6104 steps   309,530 tokens/s   329s
+[34/72] lstm m nowd budget 100.00M seed 1   about 1.3 h left (+24 runs not yet timed)
+    val 1.697  test 1.695 bits/byte   6104 steps   308,822 tokens/s   330s
+[35/72] lstm m wd1 budget 100.00M seed 0   about 1.3 h left (+24 runs not yet timed)
+    val 1.823  test 1.813 bits/byte   6104 steps   308,148 tokens/s   330s
+[36/72] lstm m wd1 budget 100.00M seed 1   about 1.2 h left (+24 runs not yet timed)
+    val 1.823  test 1.811 bits/byte   6104 steps   308,469 tokens/s   331s
+[37/72] lstm m sgd budget 100.00M seed 0   about 1.1 h left (+24 runs not yet timed)
+    val 2.032  test 2.014 bits/byte   6104 steps   311,268 tokens/s   327s
+[38/72] lstm m sgd budget 100.00M seed 1   about 1.0 h left (+24 runs not yet timed)
+    val 2.028  test 2.010 bits/byte   6104 steps   314,576 tokens/s   326s
+[39/72] lstm m smooth budget 100.00M seed 0   about 0.9 h left (+24 runs not yet timed)
+    val 1.842  test 1.842 bits/byte   6104 steps   312,190 tokens/s   327s
+[40/72] lstm m smooth budget 100.00M seed 1   about 0.8 h left (+24 runs not yet timed)
+    val 1.847  test 1.839 bits/byte   6104 steps   313,107 tokens/s   329s
+[41/72] lstm m ema budget 100.00M seed 0   about 0.7 h left (+24 runs not yet timed)
+    val 1.694  test 1.699 bits/byte   6104 steps   308,498 tokens/s   329s
+[42/72] lstm m ema budget 100.00M seed 1   about 0.6 h left (+24 runs not yet timed)
+    val 1.701  test 1.698 bits/byte   6104 steps   310,073 tokens/s   329s
+[43/72] lstm m sam budget 100.00M seed 0   about 0.5 h left (+24 runs not yet timed)
+    val 1.800  test 1.792 bits/byte   3052 steps   314,102 tokens/s   327s
+[44/72] lstm m sam budget 100.00M seed 1   about 0.4 h left (+24 runs not yet timed)
+    val 1.805  test 1.794 bits/byte   3052 steps   311,595 tokens/s   326s
+[45/72] lstm m distill budget 100.00M seed 0   about 0.4 h left (+24 runs not yet timed)
+    val 1.753  test 1.755 bits/byte   4578 steps   300,413 tokens/s   342s
+[46/72] lstm m distill budget 100.00M seed 1   about 0.3 h left (+24 runs not yet timed)
+    val 1.758  test 1.755 bits/byte   4578 steps   299,544 tokens/s   342s
+[47/72] lstm m hypergrad budget 100.00M seed 0   about 0.2 h left (+24 runs not yet timed)
+    val 1.627  test 1.633 bits/byte   6104 steps   304,171 tokens/s   336s
+[48/72] lstm m hypergrad budget 100.00M seed 1   about 0.1 h left (+24 runs not yet timed)
+    val 1.630  test 1.632 bits/byte   6104 steps   304,626 tokens/s   335s
+[49/72] tcn m base budget 100.00M seed 0   about 0.0 h left (+24 runs not yet timed)
+    val 1.813  test 1.813 bits/byte   6104 steps   266,155 tokens/s   384s
+[50/72] tcn m base budget 100.00M seed 1   about 2.4 h left
+    val 1.813  test 1.809 bits/byte   6104 steps   267,436 tokens/s   386s
+[51/72] tcn m lr3e-3 budget 100.00M seed 0   about 2.3 h left
+    val 1.771  test 1.767 bits/byte   6104 steps   269,268 tokens/s   385s
+[52/72] tcn m lr3e-3 budget 100.00M seed 1   about 2.2 h left
+    val 1.770  test 1.770 bits/byte   6104 steps   266,311 tokens/s   384s
+[53/72] tcn m lr3e-4 budget 100.00M seed 0   about 2.1 h left
+    val 1.916  test 1.909 bits/byte   6104 steps   265,914 tokens/s   386s
+[54/72] tcn m lr3e-4 budget 100.00M seed 1   about 2.0 h left
+    val 1.917  test 1.909 bits/byte   6104 steps   265,716 tokens/s   386s
+[55/72] tcn m constant budget 100.00M seed 0   about 1.9 h left
+    val 1.860  test 1.856 bits/byte   6104 steps   266,056 tokens/s   386s
+[56/72] tcn m constant budget 100.00M seed 1   about 1.8 h left
+    val 1.861  test 1.855 bits/byte   6104 steps   267,007 tokens/s   385s
+[57/72] tcn m nowd budget 100.00M seed 0   about 1.7 h left
+    val 1.820  test 1.819 bits/byte   6104 steps   270,131 tokens/s   382s
+[58/72] tcn m nowd budget 100.00M seed 1   about 1.5 h left
+    val 1.822  test 1.817 bits/byte   6104 steps   269,731 tokens/s   382s
+[59/72] tcn m wd1 budget 100.00M seed 0   about 1.4 h left
+    val 1.779  test 1.779 bits/byte   6104 steps   271,489 tokens/s   380s
+[60/72] tcn m wd1 budget 100.00M seed 1   about 1.3 h left
+    val 1.781  test 1.775 bits/byte   6104 steps   269,677 tokens/s   380s
+[61/72] tcn m sgd budget 100.00M seed 0   about 1.2 h left
+    val 1.914  test 1.910 bits/byte   6104 steps   272,087 tokens/s   377s
+[62/72] tcn m sgd budget 100.00M seed 1   about 1.1 h left
+    val 1.915  test 1.910 bits/byte   6104 steps   271,777 tokens/s   379s
+[63/72] tcn m smooth budget 100.00M seed 0   about 1.0 h left
+    val 1.948  test 1.947 bits/byte   6104 steps   268,886 tokens/s   385s
+[64/72] tcn m smooth budget 100.00M seed 1   about 0.9 h left
+    val 1.950  test 1.942 bits/byte   6104 steps   268,550 tokens/s   385s
+[65/72] tcn m ema budget 100.00M seed 0   about 0.8 h left
+    val 1.813  test 1.810 bits/byte   6104 steps   267,064 tokens/s   385s
+[66/72] tcn m ema budget 100.00M seed 1   about 0.7 h left
+    val 1.815  test 1.808 bits/byte   6104 steps   269,039 tokens/s   383s
+[67/72] tcn m sam budget 100.00M seed 0   about 0.6 h left
+    val 1.936  test 1.926 bits/byte   3052 steps   273,261 tokens/s   375s
+[68/72] tcn m sam budget 100.00M seed 1   about 0.5 h left
+    val 1.937  test 1.928 bits/byte   3052 steps   275,144 tokens/s   376s
+[69/72] tcn m distill budget 100.00M seed 0   about 0.4 h left
+    val 1.870  test 1.866 bits/byte   4578 steps   272,450 tokens/s   378s
+[70/72] tcn m distill budget 100.00M seed 1   about 0.3 h left
+    val 1.873  test 1.865 bits/byte   4578 steps   269,750 tokens/s   379s
+[71/72] tcn m hypergrad budget 100.00M seed 0   about 0.2 h left
+    val 1.765  test 1.763 bits/byte   6104 steps   260,778 tokens/s   394s
+[72/72] tcn m hypergrad budget 100.00M seed 1   about 0.1 h left
+    val 1.765  test 1.764 bits/byte   6104 steps   260,541 tokens/s   393s
+done in 6.62 h; 0 runs failed. Next: python scripts/gpu/make_lm_report.py --out results_gpu
+216 runs in ['scale']; 36 already in results_gpu/runs.jsonl; 180 to do
+torch: 2.16.0+cu132 | device: cuda | gpu: NVIDIA RTX PRO 4000 Blackwell SFF Edition | vram_gb: 23.4 | capability: 12.0 | cuda: 13.2
+corpus enwik8: 90,000,000 training bytes, 5,000,000 validation, 5,000,000 test
+[1/180] transformer s base budget 25.00M seed 0   about 0.0 h left (+180 runs not yet timed)
+    val 2.258  test 2.236 bits/byte   1526 steps   921,491 tokens/s   30s
+[2/180] transformer s base budget 25.00M seed 1   about 0.4 h left (+156 runs not yet timed)
+    val 2.270  test 2.252 bits/byte   1526 steps   911,110 tokens/s   30s
+[3/180] transformer s lr3e-3 budget 25.00M seed 0   about 0.4 h left (+156 runs not yet timed)
+    val 1.987  test 1.970 bits/byte   1526 steps   914,516 tokens/s   30s
+[4/180] transformer s lr3e-3 budget 25.00M seed 1   about 0.4 h left (+156 runs not yet timed)
+    val 2.031  test 2.008 bits/byte   1526 steps   911,668 tokens/s   30s
+[5/180] transformer s lr3e-4 budget 25.00M seed 0   about 0.4 h left (+156 runs not yet timed)
+    val 2.751  test 2.733 bits/byte   1526 steps   911,128 tokens/s   30s
+[6/180] transformer s lr3e-4 budget 25.00M seed 1   about 0.4 h left (+156 runs not yet timed)
+    val 2.794  test 2.773 bits/byte   1526 steps   916,198 tokens/s   30s
+[7/180] transformer s constant budget 25.00M seed 0   about 0.4 h left (+156 runs not yet timed)
+    val 2.151  test 2.134 bits/byte   1526 steps   912,920 tokens/s   30s
+[8/180] transformer s constant budget 25.00M seed 1   about 0.4 h left (+156 runs not yet timed)
+    val 2.148  test 2.132 bits/byte   1526 steps   917,517 tokens/s   30s
+[9/180] transformer s nowd budget 25.00M seed 0   about 0.4 h left (+156 runs not yet timed)
+    val 2.257  test 2.235 bits/byte   1526 steps   914,481 tokens/s   30s
+[10/180] transformer s nowd budget 25.00M seed 1   about 0.4 h left (+156 runs not yet timed)
+    val 2.264  test 2.244 bits/byte   1526 steps   917,252 tokens/s   29s
+[11/180] transformer s sgd budget 25.00M seed 0   about 0.4 h left (+156 runs not yet timed)
+    val 2.906  test 2.887 bits/byte   1526 steps   937,996 tokens/s   29s
+[12/180] transformer s sgd budget 25.00M seed 1   about 0.4 h left (+156 runs not yet timed)
+    val 2.931  test 2.913 bits/byte   1526 steps   937,454 tokens/s   29s
+[13/180] lstm s base budget 25.00M seed 0   about 0.4 h left (+156 runs not yet timed)
+    val 2.107  test 2.093 bits/byte   1526 steps   929,234 tokens/s   30s
+[14/180] lstm s base budget 25.00M seed 1   about 0.8 h left (+132 runs not yet timed)
+    val 2.107  test 2.088 bits/byte   1526 steps   919,354 tokens/s   30s
+[15/180] lstm s lr3e-3 budget 25.00M seed 0   about 0.8 h left (+132 runs not yet timed)
+    val 1.927  test 1.912 bits/byte   1526 steps   916,844 tokens/s   30s
+[16/180] lstm s lr3e-3 budget 25.00M seed 1   about 0.8 h left (+132 runs not yet timed)
+    val 1.934  test 1.915 bits/byte   1526 steps   925,531 tokens/s   30s
+[17/180] lstm s lr3e-4 budget 25.00M seed 0   about 0.8 h left (+132 runs not yet timed)
+    val 2.431  test 2.415 bits/byte   1526 steps   923,667 tokens/s   30s
+[18/180] lstm s lr3e-4 budget 25.00M seed 1   about 0.8 h left (+132 runs not yet timed)
+    val 2.418  test 2.407 bits/byte   1526 steps   924,819 tokens/s   30s
+[19/180] lstm s constant budget 25.00M seed 0   about 0.8 h left (+132 runs not yet timed)
+    val 2.037  test 2.030 bits/byte   1526 steps   928,976 tokens/s   30s
+[20/180] lstm s constant budget 25.00M seed 1   about 0.8 h left (+132 runs not yet timed)
+    val 2.041  test 2.023 bits/byte   1526 steps   922,829 tokens/s   30s
+[21/180] lstm s nowd budget 25.00M seed 0   about 0.7 h left (+132 runs not yet timed)
+    val 2.100  test 2.085 bits/byte   1526 steps   928,093 tokens/s   30s
+[22/180] lstm s nowd budget 25.00M seed 1   about 0.7 h left (+132 runs not yet timed)
+    val 2.099  test 2.081 bits/byte   1526 steps   925,371 tokens/s   30s
+[23/180] lstm s sgd budget 25.00M seed 0   about 0.7 h left (+132 runs not yet timed)
+    val 2.485  test 2.468 bits/byte   1526 steps   940,322 tokens/s   29s
+[24/180] lstm s sgd budget 25.00M seed 1   about 0.7 h left (+132 runs not yet timed)
+    val 2.482  test 2.466 bits/byte   1526 steps   932,612 tokens/s   29s
+[25/180] tcn s base budget 25.00M seed 0   about 0.7 h left (+132 runs not yet timed)
+    val 2.203  test 2.183 bits/byte   1526 steps   559,978 tokens/s   51s
+[26/180] tcn s base budget 25.00M seed 1   about 1.4 h left (+108 runs not yet timed)
+    val 2.204  test 2.190 bits/byte   1526 steps   561,555 tokens/s   50s
+[27/180] tcn s lr3e-3 budget 25.00M seed 0   about 1.4 h left (+108 runs not yet timed)
+    val 2.090  test 2.072 bits/byte   1526 steps   555,969 tokens/s   50s
+[28/180] tcn s lr3e-3 budget 25.00M seed 1   about 1.4 h left (+108 runs not yet timed)
+    val 2.091  test 2.075 bits/byte   1526 steps   555,008 tokens/s   50s
+[29/180] tcn s lr3e-4 budget 25.00M seed 0   about 1.4 h left (+108 runs not yet timed)
+    val 2.434  test 2.409 bits/byte   1526 steps   555,792 tokens/s   50s
+[30/180] tcn s lr3e-4 budget 25.00M seed 1   about 1.4 h left (+108 runs not yet timed)
+    val 2.438  test 2.422 bits/byte   1526 steps   557,207 tokens/s   50s
+[31/180] tcn s constant budget 25.00M seed 0   about 1.4 h left (+108 runs not yet timed)
+    val 2.177  test 2.163 bits/byte   1526 steps   559,481 tokens/s   50s
+[32/180] tcn s constant budget 25.00M seed 1   about 1.4 h left (+108 runs not yet timed)
+    val 2.181  test 2.169 bits/byte   1526 steps   556,841 tokens/s   50s
+[33/180] tcn s nowd budget 25.00M seed 0   about 1.4 h left (+108 runs not yet timed)
+    val 2.209  test 2.189 bits/byte   1526 steps   561,958 tokens/s   50s
+[34/180] tcn s nowd budget 25.00M seed 1   about 1.3 h left (+108 runs not yet timed)
+    val 2.210  test 2.196 bits/byte   1526 steps   557,068 tokens/s   50s
+[35/180] tcn s sgd budget 25.00M seed 0   about 1.3 h left (+108 runs not yet timed)
+    val 2.324  test 2.304 bits/byte   1526 steps   568,121 tokens/s   50s
+[36/180] tcn s sgd budget 25.00M seed 1   about 1.3 h left (+108 runs not yet timed)
+    val 2.322  test 2.310 bits/byte   1526 steps   564,106 tokens/s   50s
+[37/180] transformer s base budget 100.00M seed 0   about 1.3 h left (+108 runs not yet timed)
+    val 1.728  test 1.710 bits/byte   6104 steps   929,117 tokens/s   111s
+[38/180] transformer s base budget 100.00M seed 1   about 1.3 h left (+108 runs not yet timed)
+    val 1.724  test 1.707 bits/byte   6104 steps   918,633 tokens/s   111s
+[39/180] transformer s lr3e-3 budget 100.00M seed 0   about 1.3 h left (+108 runs not yet timed)
+    val 1.647  test 1.629 bits/byte   6104 steps   908,601 tokens/s   112s
+[40/180] transformer s lr3e-3 budget 100.00M seed 1   about 1.2 h left (+108 runs not yet timed)
+    val 1.648  test 1.629 bits/byte   6104 steps   917,327 tokens/s   111s
+[41/180] transformer s lr3e-4 budget 100.00M seed 0   about 1.2 h left (+108 runs not yet timed)
+    val 1.942  test 1.925 bits/byte   6104 steps   930,561 tokens/s   111s
+[42/180] transformer s lr3e-4 budget 100.00M seed 1   about 1.2 h left (+108 runs not yet timed)
+    val 1.958  test 1.942 bits/byte   6104 steps   932,644 tokens/s   111s
+[43/180] transformer s constant budget 100.00M seed 0   about 1.1 h left (+108 runs not yet timed)
+    val 1.777  test 1.758 bits/byte   6104 steps   919,765 tokens/s   111s
+[44/180] transformer s constant budget 100.00M seed 1   about 1.1 h left (+108 runs not yet timed)
+    val 1.778  test 1.760 bits/byte   6104 steps   916,445 tokens/s   111s
+[45/180] transformer s nowd budget 100.00M seed 0   about 1.1 h left (+108 runs not yet timed)
+    val 1.732  test 1.714 bits/byte   6104 steps   917,728 tokens/s   111s
+[46/180] transformer s nowd budget 100.00M seed 1   about 1.0 h left (+108 runs not yet timed)
+    val 1.725  test 1.708 bits/byte   6104 steps   922,348 tokens/s   111s
+[47/180] transformer s sgd budget 100.00M seed 0   about 1.0 h left (+108 runs not yet timed)
+    val 1.964  test 1.951 bits/byte   6104 steps   938,570 tokens/s   109s
+[48/180] transformer s sgd budget 100.00M seed 1   about 1.0 h left (+108 runs not yet timed)
+    val 1.979  test 1.966 bits/byte   6104 steps   939,668 tokens/s   109s
+[49/180] lstm s base budget 100.00M seed 0   about 0.9 h left (+108 runs not yet timed)
+    val 1.862  test 1.853 bits/byte   6104 steps   932,245 tokens/s   111s
+[50/180] lstm s base budget 100.00M seed 1   about 0.9 h left (+108 runs not yet timed)
+    val 1.864  test 1.853 bits/byte   6104 steps   923,531 tokens/s   111s
+[51/180] lstm s lr3e-3 budget 100.00M seed 0   about 0.9 h left (+108 runs not yet timed)
+    val 1.757  test 1.755 bits/byte   6104 steps   924,875 tokens/s   111s
+[52/180] lstm s lr3e-3 budget 100.00M seed 1   about 0.9 h left (+108 runs not yet timed)
+    val 1.766  test 1.758 bits/byte   6104 steps   924,075 tokens/s   111s
+[53/180] lstm s lr3e-4 budget 100.00M seed 0   about 0.8 h left (+108 runs not yet timed)
+    val 2.084  test 2.069 bits/byte   6104 steps   924,393 tokens/s   111s
+[54/180] lstm s lr3e-4 budget 100.00M seed 1   about 0.8 h left (+108 runs not yet timed)
+    val 2.079  test 2.060 bits/byte   6104 steps   923,974 tokens/s   111s
+[55/180] lstm s constant budget 100.00M seed 0   about 0.8 h left (+108 runs not yet timed)
+    val 1.841  test 1.841 bits/byte   6104 steps   926,031 tokens/s   111s
+[56/180] lstm s constant budget 100.00M seed 1   about 0.7 h left (+108 runs not yet timed)
+    val 1.846  test 1.839 bits/byte   6104 steps   921,939 tokens/s   111s
+[57/180] lstm s nowd budget 100.00M seed 0   about 0.7 h left (+108 runs not yet timed)
+    val 1.851  test 1.843 bits/byte   6104 steps   920,775 tokens/s   110s
+[58/180] lstm s nowd budget 100.00M seed 1   about 0.7 h left (+108 runs not yet timed)
+    val 1.853  test 1.845 bits/byte   6104 steps   923,958 tokens/s   110s
+[59/180] lstm s sgd budget 100.00M seed 0   about 0.7 h left (+108 runs not yet timed)
+    val 2.128  test 2.111 bits/byte   6104 steps   931,078 tokens/s   110s
+[60/180] lstm s sgd budget 100.00M seed 1   about 0.6 h left (+108 runs not yet timed)
+    val 2.133  test 2.115 bits/byte   6104 steps   936,318 tokens/s   109s
+[61/180] tcn s base budget 100.00M seed 0   about 0.6 h left (+108 runs not yet timed)
+    val 1.948  test 1.938 bits/byte   6104 steps   563,513 tokens/s   184s
+[62/180] tcn s base budget 100.00M seed 1   about 0.5 h left (+108 runs not yet timed)
+    val 1.951  test 1.940 bits/byte   6104 steps   561,092 tokens/s   183s
+[63/180] tcn s lr3e-3 budget 100.00M seed 0   about 0.5 h left (+108 runs not yet timed)
+    val 1.890  test 1.882 bits/byte   6104 steps   560,470 tokens/s   184s
+[64/180] tcn s lr3e-3 budget 100.00M seed 1   about 0.4 h left (+108 runs not yet timed)
+    val 1.894  test 1.884 bits/byte   6104 steps   556,968 tokens/s   184s
+[65/180] tcn s lr3e-4 budget 100.00M seed 0   about 0.4 h left (+108 runs not yet timed)
+    val 2.098  test 2.085 bits/byte   6104 steps   555,535 tokens/s   185s
+[66/180] tcn s lr3e-4 budget 100.00M seed 1   about 0.4 h left (+108 runs not yet timed)
+    val 2.099  test 2.084 bits/byte   6104 steps   555,474 tokens/s   185s
+[67/180] tcn s constant budget 100.00M seed 0   about 0.3 h left (+108 runs not yet timed)
+    val 1.986  test 1.977 bits/byte   6104 steps   558,160 tokens/s   185s
+[68/180] tcn s constant budget 100.00M seed 1   about 0.2 h left (+108 runs not yet timed)
+    val 1.984  test 1.974 bits/byte   6104 steps   557,070 tokens/s   185s
+[69/180] tcn s nowd budget 100.00M seed 0   about 0.2 h left (+108 runs not yet timed)
+    val 1.960  test 1.948 bits/byte   6104 steps   556,756 tokens/s   185s
+[70/180] tcn s nowd budget 100.00M seed 1   about 0.1 h left (+108 runs not yet timed)
+    val 1.962  test 1.953 bits/byte   6104 steps   562,885 tokens/s   185s
+[71/180] tcn s sgd budget 100.00M seed 0   about 0.1 h left (+108 runs not yet timed)
+    val 2.033  test 2.016 bits/byte   6104 steps   566,881 tokens/s   182s
+[72/180] tcn s sgd budget 100.00M seed 1   about 0.0 h left (+108 runs not yet timed)
+    val 2.032  test 2.016 bits/byte   6104 steps   564,361 tokens/s   182s
+[73/180] transformer m base budget 25.00M seed 0   about 0.0 h left (+108 runs not yet timed)
+    val 1.999  test 1.978 bits/byte   1526 steps   367,244 tokens/s   74s
+[74/180] transformer m base budget 25.00M seed 1   about 0.2 h left (+96 runs not yet timed)
+    val 2.002  test 1.984 bits/byte   1526 steps   370,687 tokens/s   74s
+[75/180] transformer m lr3e-3 budget 25.00M seed 0   about 0.2 h left (+96 runs not yet timed)
+    val 2.053  test 2.028 bits/byte   1526 steps   362,686 tokens/s   75s
+[76/180] transformer m lr3e-3 budget 25.00M seed 1   about 0.2 h left (+96 runs not yet timed)
+    val 1.947  test 1.922 bits/byte   1526 steps   364,707 tokens/s   75s
+[77/180] transformer m lr3e-4 budget 25.00M seed 0   about 0.2 h left (+96 runs not yet timed)
+    val 2.356  test 2.333 bits/byte   1526 steps   366,337 tokens/s   74s
+[78/180] transformer m lr3e-4 budget 25.00M seed 1   about 0.1 h left (+96 runs not yet timed)
+    val 2.352  test 2.331 bits/byte   1526 steps   366,068 tokens/s   74s
+[79/180] transformer m constant budget 25.00M seed 0   about 0.1 h left (+96 runs not yet timed)
+    val 2.113  test 2.096 bits/byte   1526 steps   365,269 tokens/s   75s
+[80/180] transformer m constant budget 25.00M seed 1   about 0.1 h left (+96 runs not yet timed)
+    val 2.012  test 1.993 bits/byte   1526 steps   364,864 tokens/s   74s
+[81/180] transformer m nowd budget 25.00M seed 0   about 0.1 h left (+96 runs not yet timed)
+    val 1.997  test 1.976 bits/byte   1526 steps   374,497 tokens/s   73s
+[82/180] transformer m nowd budget 25.00M seed 1   about 0.1 h left (+96 runs not yet timed)
+    val 1.992  test 1.973 bits/byte   1526 steps   374,292 tokens/s   74s
+[83/180] transformer m sgd budget 25.00M seed 0   about 0.0 h left (+96 runs not yet timed)
+    val 2.704  test 2.681 bits/byte   1526 steps   372,080 tokens/s   73s
+[84/180] transformer m sgd budget 25.00M seed 1   about 0.0 h left (+96 runs not yet timed)
+    val 2.757  test 2.736 bits/byte   1526 steps   374,296 tokens/s   73s
+[85/180] lstm m base budget 25.00M seed 0   about 0.0 h left (+96 runs not yet timed)
+    val 1.911  test 1.898 bits/byte   1526 steps   309,921 tokens/s   88s
+[86/180] lstm m base budget 25.00M seed 1   about 0.2 h left (+84 runs not yet timed)
+    val 1.912  test 1.896 bits/byte   1526 steps   308,769 tokens/s   88s
+[87/180] lstm m lr3e-3 budget 25.00M seed 0   about 0.2 h left (+84 runs not yet timed)
+    val 1.799  test 1.792 bits/byte   1526 steps   310,204 tokens/s   88s
+[88/180] lstm m lr3e-3 budget 25.00M seed 1   about 0.2 h left (+84 runs not yet timed)
+    val 1.795  test 1.789 bits/byte   1526 steps   315,180 tokens/s   87s
+[89/180] lstm m lr3e-4 budget 25.00M seed 0   about 0.2 h left (+84 runs not yet timed)
+    val 2.151  test 2.132 bits/byte   1526 steps   310,902 tokens/s   87s
+[90/180] lstm m lr3e-4 budget 25.00M seed 1   about 0.2 h left (+84 runs not yet timed)
+    val 2.154  test 2.136 bits/byte   1526 steps   311,261 tokens/s   88s
+[91/180] lstm m constant budget 25.00M seed 0   about 0.1 h left (+84 runs not yet timed)
+    val 1.888  test 1.880 bits/byte   1526 steps   310,159 tokens/s   88s
+[92/180] lstm m constant budget 25.00M seed 1   about 0.1 h left (+84 runs not yet timed)
+    val 1.891  test 1.878 bits/byte   1526 steps   310,651 tokens/s   88s
+[93/180] lstm m nowd budget 25.00M seed 0   about 0.1 h left (+84 runs not yet timed)
+    val 1.908  test 1.894 bits/byte   1526 steps   310,391 tokens/s   87s
+[94/180] lstm m nowd budget 25.00M seed 1   about 0.1 h left (+84 runs not yet timed)
+    val 1.908  test 1.893 bits/byte   1526 steps   310,670 tokens/s   88s
+[95/180] lstm m sgd budget 25.00M seed 0   about 0.0 h left (+84 runs not yet timed)
+    val 2.374  test 2.357 bits/byte   1526 steps   312,550 tokens/s   87s
+[96/180] lstm m sgd budget 25.00M seed 1   about 0.0 h left (+84 runs not yet timed)
+    val 2.372  test 2.357 bits/byte   1526 steps   312,209 tokens/s   87s
+[97/180] tcn m base budget 25.00M seed 0   about 0.0 h left (+84 runs not yet timed)
+    val 2.033  test 2.018 bits/byte   1526 steps   269,821 tokens/s   104s
+[98/180] tcn m base budget 25.00M seed 1   about 0.3 h left (+72 runs not yet timed)
+    val 2.032  test 2.021 bits/byte   1526 steps   269,900 tokens/s   103s
+[99/180] tcn m lr3e-3 budget 25.00M seed 0   about 0.3 h left (+72 runs not yet timed)
+    val 1.972  test 1.963 bits/byte   1526 steps   269,661 tokens/s   103s
+[100/180] tcn m lr3e-3 budget 25.00M seed 1   about 0.2 h left (+72 runs not yet timed)
+    val 1.975  test 1.963 bits/byte   1526 steps   269,835 tokens/s   104s
+[101/180] tcn m lr3e-4 budget 25.00M seed 0   about 0.2 h left (+72 runs not yet timed)
+    val 2.194  test 2.177 bits/byte   1526 steps   268,789 tokens/s   104s
+[102/180] tcn m lr3e-4 budget 25.00M seed 1   about 0.2 h left (+72 runs not yet timed)
+    val 2.193  test 2.182 bits/byte   1526 steps   268,352 tokens/s   103s
+[103/180] tcn m constant budget 25.00M seed 0   about 0.2 h left (+72 runs not yet timed)
+    val 2.066  test 2.053 bits/byte   1526 steps   270,364 tokens/s   103s
+[104/180] tcn m constant budget 25.00M seed 1   about 0.1 h left (+72 runs not yet timed)
+    val 2.068  test 2.054 bits/byte   1526 steps   269,258 tokens/s   104s
+[105/180] tcn m nowd budget 25.00M seed 0   about 0.1 h left (+72 runs not yet timed)
+    val 2.038  test 2.024 bits/byte   1526 steps   268,842 tokens/s   103s
+[106/180] tcn m nowd budget 25.00M seed 1   about 0.1 h left (+72 runs not yet timed)
+    val 2.036  test 2.024 bits/byte   1526 steps   269,420 tokens/s   103s
+[107/180] tcn m sgd budget 25.00M seed 0   about 0.1 h left (+72 runs not yet timed)
+    val 2.203  test 2.188 bits/byte   1526 steps   271,267 tokens/s   102s
+[108/180] tcn m sgd budget 25.00M seed 1   about 0.0 h left (+72 runs not yet timed)
+    val 2.198  test 2.187 bits/byte   1526 steps   271,707 tokens/s   102s
+[109/180] transformer l base budget 25.00M seed 0   about 0.0 h left (+72 runs not yet timed)
+    val 1.754  test 1.734 bits/byte   1526 steps   124,565 tokens/s   218s
+[110/180] transformer l base budget 25.00M seed 1   about 3.3 h left (+48 runs not yet timed)
+    val 1.749  test 1.726 bits/byte   1526 steps   124,956 tokens/s   217s
+[111/180] transformer l lr3e-3 budget 25.00M seed 0   about 3.2 h left (+48 runs not yet timed)
+    val 3.667  test 3.654 bits/byte   1526 steps   126,510 tokens/s   216s
+[112/180] transformer l lr3e-3 budget 25.00M seed 1   about 3.1 h left (+48 runs not yet timed)
+    val 3.613  test 3.601 bits/byte   1526 steps   125,540 tokens/s   217s
+[113/180] transformer l lr3e-4 budget 25.00M seed 0   about 3.1 h left (+48 runs not yet timed)
+    val 1.976  test 1.959 bits/byte   1526 steps   125,216 tokens/s   217s
+[114/180] transformer l lr3e-4 budget 25.00M seed 1   about 3.1 h left (+48 runs not yet timed)
+    val 1.947  test 1.928 bits/byte   1526 steps   125,166 tokens/s   217s
+[115/180] transformer l constant budget 25.00M seed 0   about 3.0 h left (+48 runs not yet timed)
+    val 1.983  test 1.965 bits/byte   1526 steps   124,581 tokens/s   218s
+[116/180] transformer l constant budget 25.00M seed 1   about 3.0 h left (+48 runs not yet timed)
+    val 2.142  test 2.118 bits/byte   1526 steps   124,467 tokens/s   218s
+[117/180] transformer l nowd budget 25.00M seed 0   about 2.9 h left (+48 runs not yet timed)
+    val 1.754  test 1.735 bits/byte   1526 steps   125,393 tokens/s   216s
+[118/180] transformer l nowd budget 25.00M seed 1   about 2.8 h left (+48 runs not yet timed)
+    val 1.745  test 1.726 bits/byte   1526 steps   125,337 tokens/s   216s
+[119/180] transformer l sgd budget 25.00M seed 0   about 2.8 h left (+48 runs not yet timed)
+    val 2.350  test 2.329 bits/byte   1526 steps   126,495 tokens/s   214s
+[120/180] transformer l sgd budget 25.00M seed 1   about 2.7 h left (+48 runs not yet timed)
+    val 2.324  test 2.305 bits/byte   1526 steps   127,707 tokens/s   214s
+[121/180] lstm l base budget 25.00M seed 0   about 2.6 h left (+48 runs not yet timed)
+    val 1.786  test 1.776 bits/byte   1526 steps   83,930 tokens/s   323s
+[122/180] lstm l base budget 25.00M seed 1   about 7.5 h left (+24 runs not yet timed)
+    val 1.790  test 1.780 bits/byte   1526 steps   84,546 tokens/s   320s
+[123/180] lstm l lr3e-3 budget 25.00M seed 0   about 7.4 h left (+24 runs not yet timed)
+    val 1.733  test 1.732 bits/byte   1526 steps   85,487 tokens/s   319s
+[124/180] lstm l lr3e-3 budget 25.00M seed 1   about 7.2 h left (+24 runs not yet timed)
+    val 1.738  test 1.730 bits/byte   1526 steps   84,810 tokens/s   319s
+[125/180] lstm l lr3e-4 budget 25.00M seed 0   about 7.2 h left (+24 runs not yet timed)
+    val 1.953  test 1.936 bits/byte   1526 steps   85,508 tokens/s   317s
+[126/180] lstm l lr3e-4 budget 25.00M seed 1   about 7.1 h left (+24 runs not yet timed)
+    val 1.953  test 1.938 bits/byte   1526 steps   85,970 tokens/s   316s
+[127/180] lstm l constant budget 25.00M seed 0   about 7.0 h left (+24 runs not yet timed)
+    val 1.810  test 1.807 bits/byte   1526 steps   85,757 tokens/s   317s
+[128/180] lstm l constant budget 25.00M seed 1   about 6.9 h left (+24 runs not yet timed)
+    val 1.812  test 1.803 bits/byte   1526 steps   84,326 tokens/s   318s
+[129/180] lstm l nowd budget 25.00M seed 0   about 6.9 h left (+24 runs not yet timed)
+    val 1.785  test 1.777 bits/byte   1526 steps   86,004 tokens/s   318s
+[130/180] lstm l nowd budget 25.00M seed 1   about 6.7 h left (+24 runs not yet timed)
+    val 1.789  test 1.780 bits/byte   1526 steps   85,679 tokens/s   317s
+[131/180] lstm l sgd budget 25.00M seed 0   about 6.7 h left (+24 runs not yet timed)
+    val 2.313  test 2.294 bits/byte   1526 steps   86,054 tokens/s   315s
+[132/180] lstm l sgd budget 25.00M seed 1   about 6.6 h left (+24 runs not yet timed)
+    val 2.309  test 2.291 bits/byte   1526 steps   86,712 tokens/s   313s
+[133/180] tcn l base budget 25.00M seed 0   about 6.5 h left (+24 runs not yet timed)
+    val 1.952  test 1.941 bits/byte   1526 steps   94,452 tokens/s   296s
+[134/180] tcn l base budget 25.00M seed 1   about 10.8 h left
+    val 1.954  test 1.942 bits/byte   1526 steps   94,899 tokens/s   293s
+[135/180] tcn l lr3e-3 budget 25.00M seed 0   about 10.7 h left
+    val 1.919  test 1.908 bits/byte   1526 steps   94,627 tokens/s   293s
+[136/180] tcn l lr3e-3 budget 25.00M seed 1   about 10.6 h left
+    val 1.924  test 1.915 bits/byte   1526 steps   95,874 tokens/s   291s
+[137/180] tcn l lr3e-4 budget 25.00M seed 0   about 10.5 h left
+    val 2.031  test 2.016 bits/byte   1526 steps   94,498 tokens/s   292s
+[138/180] tcn l lr3e-4 budget 25.00M seed 1   about 10.5 h left
+    val 2.031  test 2.021 bits/byte   1526 steps   94,561 tokens/s   293s
+[139/180] tcn l constant budget 25.00M seed 0   about 10.4 h left
+    val 2.022  test 2.016 bits/byte   1526 steps   93,886 tokens/s   294s
+[140/180] tcn l constant budget 25.00M seed 1   about 10.4 h left
+    val 2.020  test 2.012 bits/byte   1526 steps   94,022 tokens/s   295s
+[141/180] tcn l nowd budget 25.00M seed 0   about 10.3 h left
+    val 1.954  test 1.942 bits/byte   1526 steps   94,864 tokens/s   292s
+[142/180] tcn l nowd budget 25.00M seed 1   about 10.2 h left
+    val 1.957  test 1.944 bits/byte   1526 steps   94,439 tokens/s   292s
+[143/180] tcn l sgd budget 25.00M seed 0   about 10.1 h left
+    val 2.137  test 2.121 bits/byte   1526 steps   95,322 tokens/s   292s
+[144/180] tcn l sgd budget 25.00M seed 1   about 10.0 h left
+    val 2.134  test 2.121 bits/byte   1526 steps   95,611 tokens/s   291s
+[145/180] transformer l base budget 100.00M seed 0   about 9.9 h left
+    val 1.470  test 1.459 bits/byte   6104 steps   126,737 tokens/s   806s
+[146/180] transformer l base budget 100.00M seed 1   about 9.7 h left
+    val 1.470  test 1.457 bits/byte   6104 steps   126,176 tokens/s   810s
+[147/180] transformer l lr3e-3 budget 100.00M seed 0   about 9.5 h left
+    val 2.586  test 2.568 bits/byte   6104 steps   128,568 tokens/s   800s
+[148/180] transformer l lr3e-3 budget 100.00M seed 1   about 9.3 h left
+    val 1.958  test 1.934 bits/byte   6104 steps   127,820 tokens/s   803s
+[149/180] transformer l lr3e-4 budget 100.00M seed 0   about 9.1 h left
+    val 1.554  test 1.541 bits/byte   6104 steps   126,898 tokens/s   808s
+[150/180] transformer l lr3e-4 budget 100.00M seed 1   about 8.9 h left
+    val 1.554  test 1.542 bits/byte   6104 steps   126,130 tokens/s   809s
+[151/180] transformer l constant budget 100.00M seed 0   about 8.7 h left
+    val 1.635  test 1.618 bits/byte   6104 steps   125,187 tokens/s   813s
+[152/180] transformer l constant budget 100.00M seed 1   about 8.4 h left
+    val 1.657  test 1.645 bits/byte   6104 steps   125,601 tokens/s   814s
+[153/180] transformer l nowd budget 100.00M seed 0   about 8.2 h left
+    val 1.477  test 1.464 bits/byte   6104 steps   125,752 tokens/s   811s
+[154/180] transformer l nowd budget 100.00M seed 1   about 8.0 h left
+    val 1.474  test 1.461 bits/byte   6104 steps   126,701 tokens/s   807s
+[155/180] transformer l sgd budget 100.00M seed 0   about 7.8 h left
+    val 1.741  test 1.741 bits/byte   6104 steps   127,807 tokens/s   794s
+[156/180] transformer l sgd budget 100.00M seed 1   about 7.5 h left
+    val 1.742  test 1.739 bits/byte   6104 steps   130,188 tokens/s   794s
+[157/180] lstm l base budget 100.00M seed 0   about 7.3 h left
+    val 1.585  test 1.591 bits/byte   6104 steps   84,242 tokens/s   1199s
+[158/180] lstm l base budget 100.00M seed 1   about 7.1 h left
+    val 1.585  test 1.591 bits/byte   6104 steps   85,594 tokens/s   1199s
+[159/180] lstm l lr3e-3 budget 100.00M seed 0   about 6.7 h left
+    val 1.557  test 1.567 bits/byte   6104 steps   86,168 tokens/s   1195s
+[160/180] lstm l lr3e-3 budget 100.00M seed 1   about 6.4 h left
+    val 1.558  test 1.565 bits/byte   6104 steps   85,120 tokens/s   1198s
+[161/180] lstm l lr3e-4 budget 100.00M seed 0   about 6.1 h left
+    val 1.702  test 1.703 bits/byte   6104 steps   85,411 tokens/s   1196s
+[162/180] lstm l lr3e-4 budget 100.00M seed 1   about 5.8 h left
+    val 1.704  test 1.703 bits/byte   6104 steps   85,505 tokens/s   1203s
+[163/180] lstm l constant budget 100.00M seed 0   about 5.4 h left
+    val 1.624  test 1.634 bits/byte   6104 steps   85,186 tokens/s   1198s
+[164/180] lstm l constant budget 100.00M seed 1   about 5.1 h left
+    val 1.622  test 1.634 bits/byte   6104 steps   84,240 tokens/s   1201s
+[165/180] lstm l nowd budget 100.00M seed 0   about 4.8 h left
+    val 1.592  test 1.596 bits/byte   6104 steps   85,243 tokens/s   1202s
+[166/180] lstm l nowd budget 100.00M seed 1   about 4.5 h left
+    val 1.594  test 1.603 bits/byte   6104 steps   84,215 tokens/s   1206s
+[167/180] lstm l sgd budget 100.00M seed 0   about 4.1 h left
+    val 1.962  test 1.947 bits/byte   6104 steps   86,128 tokens/s   1189s
+[168/180] lstm l sgd budget 100.00M seed 1   about 3.8 h left
+    val 1.964  test 1.948 bits/byte   6104 steps   85,296 tokens/s   1193s
+[169/180] tcn l base budget 100.00M seed 0   about 3.5 h left
+    val 1.721  test 1.726 bits/byte   6104 steps   92,960 tokens/s   1107s
+[170/180] tcn l base budget 100.00M seed 1   about 3.3 h left
+    val 1.727  test 1.724 bits/byte   6104 steps   92,929 tokens/s   1102s
+[171/180] tcn l lr3e-3 budget 100.00M seed 0   about 3.0 h left
+    val 1.704  test 1.708 bits/byte   6104 steps   93,144 tokens/s   1104s
+[172/180] tcn l lr3e-3 budget 100.00M seed 1   about 2.7 h left
+    val 1.709  test 1.709 bits/byte   6104 steps   92,850 tokens/s   1105s
+[173/180] tcn l lr3e-4 budget 100.00M seed 0   about 2.4 h left
+    val 1.793  test 1.789 bits/byte   6104 steps   93,337 tokens/s   1099s
+[174/180] tcn l lr3e-4 budget 100.00M seed 1   about 2.1 h left
+    val 1.795  test 1.792 bits/byte   6104 steps   93,193 tokens/s   1102s
+[175/180] tcn l constant budget 100.00M seed 0   about 1.8 h left
+    val 1.774  test 1.775 bits/byte   6104 steps   93,063 tokens/s   1102s
+[176/180] tcn l constant budget 100.00M seed 1   about 1.5 h left
+    val 1.778  test 1.782 bits/byte   6104 steps   92,874 tokens/s   1105s
+[177/180] tcn l nowd budget 100.00M seed 0   about 1.2 h left
+    val 1.727  test 1.730 bits/byte   6104 steps   93,665 tokens/s   1098s
+[178/180] tcn l nowd budget 100.00M seed 1   about 0.9 h left
+    val 1.733  test 1.732 bits/byte   6104 steps   93,461 tokens/s   1096s
+[179/180] tcn l sgd budget 100.00M seed 0   about 0.6 h left
+    val 1.845  test 1.841 bits/byte   6104 steps   93,856 tokens/s   1093s
+[180/180] tcn l sgd budget 100.00M seed 1   about 0.3 h left
+    val 1.846  test 1.843 bits/byte   6104 steps   93,913 tokens/s   1092s
+done in 15.70 h; 0 runs failed. Next: python scripts/gpu/make_lm_report.py --out results_gpu
+wrote results_gpu/LM_RESULTS.md (6 complete grids from 270 runs)

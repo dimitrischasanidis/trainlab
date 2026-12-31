@@ -1,0 +1,270 @@
+{
+ "task": "mod53-add-train0.5-noise0.1",
+ "arch": "gru",
+ "n_recipes": 16,
+ "max_budget": 768000,
+ "total_spent": 2305562.666666667,
+ "predicted_spent": 2304000.0,
+ "rungs": [
+  {
+   "rung": 0,
+   "budget_each": 48000.0,
+   "scores": [
+    [
+     "sampled-05",
+     0.010714286006987095
+    ],
+    [
+     "sampled-00",
+     0.0071428571827709675
+    ],
+    [
+     "sampled-15",
+     0.0071428571827709675
+    ],
+    [
+     "sampled-04",
+     0.0035714285913854837
+    ],
+    [
+     "sampled-06",
+     0.0035714285913854837
+    ],
+    [
+     "sampled-07",
+     0.0035714285913854837
+    ],
+    [
+     "sampled-08",
+     0.0035714285913854837
+    ],
+    [
+     "sampled-11",
+     0.0035714285913854837
+    ],
+    [
+     "sampled-12",
+     0.0035714285913854837
+    ],
+    [
+     "sampled-14",
+     0.0035714285913854837
+    ],
+    [
+     "sampled-01",
+     0.0
+    ],
+    [
+     "sampled-02",
+     0.0
+    ],
+    [
+     "sampled-03",
+     0.0
+    ],
+    [
+     "sampled-09",
+     0.0
+    ],
+    [
+     "sampled-10",
+     0.0
+    ],
+    [
+     "sampled-13",
+     0.0
+    ]
+   ],
+   "kept": [
+    "sampled-05",
+    "sampled-00",
+    "sampled-15",
+    "sampled-04",
+    "sampled-06",
+    "sampled-07",
+    "sampled-08",
+    "sampled-11"
+   ]
+  },
+  {
+   "rung": 1,
+   "budget_each": 96000.0,
+   "scores": [
+    [
+     "sampled-00",
+     0.0071428571827709675
+    ],
+    [
+     "sampled-11",
+     0.0071428571827709675
+    ],
+    [
+     "sampled-05",
+     0.0035714285913854837
+    ],
+    [
+     "sampled-15",
+     0.0035714285913854837
+    ],
+    [
+     "sampled-04",
+     0.0035714285913854837
+    ],
+    [
+     "sampled-06",
+     0.0035714285913854837
+    ],
+    [
+     "sampled-08",
+     0.0035714285913854837
+    ],
+    [
+     "sampled-07",
+     0.0
+    ]
+   ],
+   "kept": [
+    "sampled-00",
+    "sampled-11",
+    "sampled-05",
+    "sampled-15"
+   ]
+  },
+  {
+   "rung": 2,
+   "budget_each": 192000.0,
+   "scores": [
+    [
+     "sampled-11",
+     0.0035714285913854837
+    ],
+    [
+     "sampled-00",
+     0.0
+    ],
+    [
+     "sampled-05",
+     0.0
+    ],
+    [
+     "sampled-15",
+     0.0
+    ]
+   ],
+   "kept": [
+    "sampled-11",
+    "sampled-00"
+   ]
+  },
+  {
+   "rung": 3,
+   "budget_each": 384000.0,
+   "scores": [
+    [
+     "sampled-11",
+     0.0035714285913854837
+    ],
+    [
+     "sampled-00",
+     0.0
+    ]
+   ],
+   "kept": [
+    "sampled-11"
+   ]
+  },
+  {
+   "rung": 4,
+   "budget_each": 768000.0,
+   "scores": [
+    [
+     "sampled-11",
+     0.0035714285913854837
+    ]
+   ],
+   "kept": [
+    "sampled-11"
+   ]
+  }
+ ],
+ "winner": {
+  "name": "sampled-11",
+  "optimizer": "sgd",
+  "lr": 0.011988294804954142,
+  "weight_decay": 0.0,
+  "momentum": 0.9,
+  "betas": [
+   0.9,
+   0.98
+  ],
+  "batch_size": 256,
+  "grad_clip": 0.0,
+  "schedule": "cosine",
+  "warmup": 0.1,
+  "label_smoothing": 0.2,
+  "sam_rho": 0.1,
+  "distill_alpha": 0.0,
+  "distill_tau": 2.0,
+  "distill_ema": 0.99,
+  "sampler": "uniform",
+  "uniform_mix": 0.3,
+  "curriculum_start": 0.3,
+  "curriculum_full_at": 0.5,
+  "averaging": "none",
+  "ema_decay": 0.999,
+  "tail_start": 0.75,
+  "hypergrad": 0.0
+ },
+ "winner_diff_from_plain": {
+  "optimizer": [
+   "adamw",
+   "sgd"
+  ],
+  "lr": [
+   0.001,
+   0.011988294804954142
+  ],
+  "schedule": [
+   "constant",
+   "cosine"
+  ],
+  "warmup": [
+   0.0,
+   0.1
+  ],
+  "label_smoothing": [
+   0.0,
+   0.2
+  ],
+  "sam_rho": [
+   0.0,
+   0.1
+  ]
+ },
+ "search_run_final": {
+  "budget": 768000.0,
+  "step": 1500,
+  "lr": 1.6230407925233144e-08,
+  "noisy_share_sampled": 0.09962760416666666,
+  "train_loss": 3.828310012817383,
+  "train_acc": 0.061965811997652054,
+  "train_clean_acc": 0.045584045350551605,
+  "noise_memorised": 0.16428571939468384,
+  "val_loss": 4.124063968658447,
+  "val_acc": 0.0035714285913854837,
+  "test_loss": 4.151978015899658,
+  "test_acc": 0.003555555595085025
+ },
+ "confirm": {
+  "seeds": [
+   0,
+   1,
+   2
+  ],
+  "test_acc": [
+   0.003555555595085025,
+   0.0008888888987712562,
+   0.003555555595085025
+  ]
+ }
+}

@@ -1,0 +1,1685 @@
+{
+ "budget": 768000,
+ "runs": [
+  {
+   "recipe": "wd",
+   "damage": 0.0,
+   "seed": 0,
+   "start_test_acc": 1.0,
+   "start_train_acc": 1.0,
+   "final_test_acc": 1.0,
+   "final_train_acc": 1.0,
+   "final_all_inputs_acc": 1.0,
+   "history": [
+    {
+     "budget": 0.0,
+     "test_acc": 1.0
+    },
+    {
+     "budget": 32000.0,
+     "test_acc": 1.0
+    },
+    {
+     "budget": 64000.0,
+     "test_acc": 1.0
+    },
+    {
+     "budget": 96000.0,
+     "test_acc": 1.0
+    },
+    {
+     "budget": 128000.0,
+     "test_acc": 1.0
+    },
+    {
+     "budget": 160000.0,
+     "test_acc": 1.0
+    },
+    {
+     "budget": 192000.0,
+     "test_acc": 0.06330014020204544
+    },
+    {
+     "budget": 224000.0,
+     "test_acc": 1.0
+    },
+    {
+     "budget": 256000.0,
+     "test_acc": 1.0
+    },
+    {
+     "budget": 288000.0,
+     "test_acc": 1.0
+    },
+    {
+     "budget": 320000.0,
+     "test_acc": 1.0
+    },
+    {
+     "budget": 352000.0,
+     "test_acc": 0.22830726206302643
+    },
+    {
+     "budget": 384000.0,
+     "test_acc": 1.0
+    },
+    {
+     "budget": 416000.0,
+     "test_acc": 1.0
+    },
+    {
+     "budget": 448000.0,
+     "test_acc": 1.0
+    },
+    {
+     "budget": 480000.0,
+     "test_acc": 1.0
+    },
+    {
+     "budget": 512000.0,
+     "test_acc": 1.0
+    },
+    {
+     "budget": 544000.0,
+     "test_acc": 0.8620198965072632
+    },
+    {
+     "budget": 576000.0,
+     "test_acc": 1.0
+    },
+    {
+     "budget": 608000.0,
+     "test_acc": 1.0
+    },
+    {
+     "budget": 640000.0,
+     "test_acc": 1.0
+    },
+    {
+     "budget": 672000.0,
+     "test_acc": 1.0
+    },
+    {
+     "budget": 704000.0,
+     "test_acc": 1.0
+    },
+    {
+     "budget": 736000.0,
+     "test_acc": 1.0
+    },
+    {
+     "budget": 768000.0,
+     "test_acc": 1.0
+    }
+   ]
+  },
+  {
+   "recipe": "wd",
+   "damage": 0.0,
+   "seed": 1,
+   "start_test_acc": 1.0,
+   "start_train_acc": 1.0,
+   "final_test_acc": 1.0,
+   "final_train_acc": 1.0,
+   "final_all_inputs_acc": 1.0,
+   "history": [
+    {
+     "budget": 0.0,
+     "test_acc": 1.0
+    },
+    {
+     "budget": 32000.0,
+     "test_acc": 0.9992887377738953
+    },
+    {
+     "budget": 64000.0,
+     "test_acc": 1.0
+    },
+    {
+     "budget": 96000.0,
+     "test_acc": 1.0
+    },
+    {
+     "budget": 128000.0,
+     "test_acc": 1.0
+    },
+    {
+     "budget": 160000.0,
+     "test_acc": 1.0
+    },
+    {
+     "budget": 192000.0,
+     "test_acc": 1.0
+    },
+    {
+     "budget": 224000.0,
+     "test_acc": 1.0
+    },
+    {
+     "budget": 256000.0,
+     "test_acc": 1.0
+    },
+    {
+     "budget": 288000.0,
+     "test_acc": 1.0
+    },
+    {
+     "budget": 320000.0,
+     "test_acc": 1.0
+    },
+    {
+     "budget": 352000.0,
+     "test_acc": 0.7539117932319641
+    },
+    {
+     "budget": 384000.0,
+     "test_acc": 1.0
+    },
+    {
+     "budget": 416000.0,
+     "test_acc": 1.0
+    },
+    {
+     "budget": 448000.0,
+     "test_acc": 1.0
+    },
+    {
+     "budget": 480000.0,
+     "test_acc": 1.0
+    },
+    {
+     "budget": 512000.0,
+     "test_acc": 1.0
+    },
+    {
+     "budget": 544000.0,
+     "test_acc": 1.0
+    },
+    {
+     "budget": 576000.0,
+     "test_acc": 0.9971550703048706
+    },
+    {
+     "budget": 608000.0,
+     "test_acc": 1.0
+    },
+    {
+     "budget": 640000.0,
+     "test_acc": 1.0
+    },
+    {
+     "budget": 672000.0,
+     "test_acc": 1.0
+    },
+    {
+     "budget": 704000.0,
+     "test_acc": 1.0
+    },
+    {
+     "budget": 736000.0,
+     "test_acc": 1.0
+    },
+    {
+     "budget": 768000.0,
+     "test_acc": 1.0
+    }
+   ]
+  },
+  {
+   "recipe": "wd",
+   "damage": 0.0,
+   "seed": 2,
+   "start_test_acc": 1.0,
+   "start_train_acc": 1.0,
+   "final_test_acc": 1.0,
+   "final_train_acc": 1.0,
+   "final_all_inputs_acc": 1.0,
+   "history": [
+    {
+     "budget": 0.0,
+     "test_acc": 1.0
+    },
+    {
+     "budget": 32000.0,
+     "test_acc": 1.0
+    },
+    {
+     "budget": 64000.0,
+     "test_acc": 1.0
+    },
+    {
+     "budget": 96000.0,
+     "test_acc": 1.0
+    },
+    {
+     "budget": 128000.0,
+     "test_acc": 1.0
+    },
+    {
+     "budget": 160000.0,
+     "test_acc": 1.0
+    },
+    {
+     "budget": 192000.0,
+     "test_acc": 1.0
+    },
+    {
+     "budget": 224000.0,
+     "test_acc": 1.0
+    },
+    {
+     "budget": 256000.0,
+     "test_acc": 1.0
+    },
+    {
+     "budget": 288000.0,
+     "test_acc": 1.0
+    },
+    {
+     "budget": 320000.0,
+     "test_acc": 1.0
+    },
+    {
+     "budget": 352000.0,
+     "test_acc": 0.9992887377738953
+    },
+    {
+     "budget": 384000.0,
+     "test_acc": 1.0
+    },
+    {
+     "budget": 416000.0,
+     "test_acc": 1.0
+    },
+    {
+     "budget": 448000.0,
+     "test_acc": 1.0
+    },
+    {
+     "budget": 480000.0,
+     "test_acc": 1.0
+    },
+    {
+     "budget": 512000.0,
+     "test_acc": 1.0
+    },
+    {
+     "budget": 544000.0,
+     "test_acc": 1.0
+    },
+    {
+     "budget": 576000.0,
+     "test_acc": 1.0
+    },
+    {
+     "budget": 608000.0,
+     "test_acc": 1.0
+    },
+    {
+     "budget": 640000.0,
+     "test_acc": 1.0
+    },
+    {
+     "budget": 672000.0,
+     "test_acc": 1.0
+    },
+    {
+     "budget": 704000.0,
+     "test_acc": 1.0
+    },
+    {
+     "budget": 736000.0,
+     "test_acc": 1.0
+    },
+    {
+     "budget": 768000.0,
+     "test_acc": 1.0
+    }
+   ]
+  },
+  {
+   "recipe": "wd",
+   "damage": 0.1,
+   "seed": 0,
+   "start_test_acc": 0.6571835279464722,
+   "start_train_acc": 0.6616206765174866,
+   "final_test_acc": 1.0,
+   "final_train_acc": 1.0,
+   "final_all_inputs_acc": 1.0,
+   "history": [
+    {
+     "budget": 0.0,
+     "test_acc": 0.6571835279464722
+    },
+    {
+     "budget": 32000.0,
+     "test_acc": 0.9992887377738953
+    },
+    {
+     "budget": 64000.0,
+     "test_acc": 1.0
+    },
+    {
+     "budget": 96000.0,
+     "test_acc": 1.0
+    },
+    {
+     "budget": 128000.0,
+     "test_acc": 1.0
+    },
+    {
+     "budget": 160000.0,
+     "test_acc": 1.0
+    },
+    {
+     "budget": 192000.0,
+     "test_acc": 1.0
+    },
+    {
+     "budget": 224000.0,
+     "test_acc": 1.0
+    },
+    {
+     "budget": 256000.0,
+     "test_acc": 0.5469416975975037
+    },
+    {
+     "budget": 288000.0,
+     "test_acc": 1.0
+    },
+    {
+     "budget": 320000.0,
+     "test_acc": 1.0
+    },
+    {
+     "budget": 352000.0,
+     "test_acc": 1.0
+    },
+    {
+     "budget": 384000.0,
+     "test_acc": 1.0
+    },
+    {
+     "budget": 416000.0,
+     "test_acc": 1.0
+    },
+    {
+     "budget": 448000.0,
+     "test_acc": 1.0
+    },
+    {
+     "budget": 480000.0,
+     "test_acc": 0.8143669962882996
+    },
+    {
+     "budget": 512000.0,
+     "test_acc": 1.0
+    },
+    {
+     "budget": 544000.0,
+     "test_acc": 1.0
+    },
+    {
+     "budget": 576000.0,
+     "test_acc": 1.0
+    },
+    {
+     "budget": 608000.0,
+     "test_acc": 1.0
+    },
+    {
+     "budget": 640000.0,
+     "test_acc": 1.0
+    },
+    {
+     "budget": 672000.0,
+     "test_acc": 1.0
+    },
+    {
+     "budget": 704000.0,
+     "test_acc": 1.0
+    },
+    {
+     "budget": 736000.0,
+     "test_acc": 1.0
+    },
+    {
+     "budget": 768000.0,
+     "test_acc": 1.0
+    }
+   ]
+  },
+  {
+   "recipe": "wd",
+   "damage": 0.1,
+   "seed": 1,
+   "start_test_acc": 0.7183499336242676,
+   "start_train_acc": 0.7426536083221436,
+   "final_test_acc": 1.0,
+   "final_train_acc": 1.0,
+   "final_all_inputs_acc": 1.0,
+   "history": [
+    {
+     "budget": 0.0,
+     "test_acc": 0.7183499336242676
+    },
+    {
+     "budget": 32000.0,
+     "test_acc": 1.0
+    },
+    {
+     "budget": 64000.0,
+     "test_acc": 1.0
+    },
+    {
+     "budget": 96000.0,
+     "test_acc": 1.0
+    },
+    {
+     "budget": 128000.0,
+     "test_acc": 1.0
+    },
+    {
+     "budget": 160000.0,
+     "test_acc": 1.0
+    },
+    {
+     "budget": 192000.0,
+     "test_acc": 1.0
+    },
+    {
+     "budget": 224000.0,
+     "test_acc": 1.0
+    },
+    {
+     "budget": 256000.0,
+     "test_acc": 0.07681365311145782
+    },
+    {
+     "budget": 288000.0,
+     "test_acc": 1.0
+    },
+    {
+     "budget": 320000.0,
+     "test_acc": 1.0
+    },
+    {
+     "budget": 352000.0,
+     "test_acc": 1.0
+    },
+    {
+     "budget": 384000.0,
+     "test_acc": 0.9864864945411682
+    },
+    {
+     "budget": 416000.0,
+     "test_acc": 1.0
+    },
+    {
+     "budget": 448000.0,
+     "test_acc": 1.0
+    },
+    {
+     "budget": 480000.0,
+     "test_acc": 1.0
+    },
+    {
+     "budget": 512000.0,
+     "test_acc": 1.0
+    },
+    {
+     "budget": 544000.0,
+     "test_acc": 1.0
+    },
+    {
+     "budget": 576000.0,
+     "test_acc": 1.0
+    },
+    {
+     "budget": 608000.0,
+     "test_acc": 1.0
+    },
+    {
+     "budget": 640000.0,
+     "test_acc": 1.0
+    },
+    {
+     "budget": 672000.0,
+     "test_acc": 1.0
+    },
+    {
+     "budget": 704000.0,
+     "test_acc": 1.0
+    },
+    {
+     "budget": 736000.0,
+     "test_acc": 1.0
+    },
+    {
+     "budget": 768000.0,
+     "test_acc": 1.0
+    }
+   ]
+  },
+  {
+   "recipe": "wd",
+   "damage": 0.1,
+   "seed": 2,
+   "start_test_acc": 0.7297297120094299,
+   "start_train_acc": 0.7399821877479553,
+   "final_test_acc": 1.0,
+   "final_train_acc": 1.0,
+   "final_all_inputs_acc": 1.0,
+   "history": [
+    {
+     "budget": 0.0,
+     "test_acc": 0.7297297120094299
+    },
+    {
+     "budget": 32000.0,
+     "test_acc": 1.0
+    },
+    {
+     "budget": 64000.0,
+     "test_acc": 1.0
+    },
+    {
+     "budget": 96000.0,
+     "test_acc": 1.0
+    },
+    {
+     "budget": 128000.0,
+     "test_acc": 1.0
+    },
+    {
+     "budget": 160000.0,
+     "test_acc": 1.0
+    },
+    {
+     "budget": 192000.0,
+     "test_acc": 1.0
+    },
+    {
+     "budget": 224000.0,
+     "test_acc": 1.0
+    },
+    {
+     "budget": 256000.0,
+     "test_acc": 0.3378378450870514
+    },
+    {
+     "budget": 288000.0,
+     "test_acc": 1.0
+    },
+    {
+     "budget": 320000.0,
+     "test_acc": 1.0
+    },
+    {
+     "budget": 352000.0,
+     "test_acc": 1.0
+    },
+    {
+     "budget": 384000.0,
+     "test_acc": 1.0
+    },
+    {
+     "budget": 416000.0,
+     "test_acc": 1.0
+    },
+    {
+     "budget": 448000.0,
+     "test_acc": 1.0
+    },
+    {
+     "budget": 480000.0,
+     "test_acc": 1.0
+    },
+    {
+     "budget": 512000.0,
+     "test_acc": 1.0
+    },
+    {
+     "budget": 544000.0,
+     "test_acc": 1.0
+    },
+    {
+     "budget": 576000.0,
+     "test_acc": 1.0
+    },
+    {
+     "budget": 608000.0,
+     "test_acc": 1.0
+    },
+    {
+     "budget": 640000.0,
+     "test_acc": 1.0
+    },
+    {
+     "budget": 672000.0,
+     "test_acc": 1.0
+    },
+    {
+     "budget": 704000.0,
+     "test_acc": 1.0
+    },
+    {
+     "budget": 736000.0,
+     "test_acc": 1.0
+    },
+    {
+     "budget": 768000.0,
+     "test_acc": 1.0
+    }
+   ]
+  },
+  {
+   "recipe": "wd",
+   "damage": 0.2,
+   "seed": 0,
+   "start_test_acc": 0.25462305545806885,
+   "start_train_acc": 0.23953695595264435,
+   "final_test_acc": 1.0,
+   "final_train_acc": 1.0,
+   "final_all_inputs_acc": 1.0,
+   "history": [
+    {
+     "budget": 0.0,
+     "test_acc": 0.25462305545806885
+    },
+    {
+     "budget": 32000.0,
+     "test_acc": 1.0
+    },
+    {
+     "budget": 64000.0,
+     "test_acc": 1.0
+    },
+    {
+     "budget": 96000.0,
+     "test_acc": 1.0
+    },
+    {
+     "budget": 128000.0,
+     "test_acc": 1.0
+    },
+    {
+     "budget": 160000.0,
+     "test_acc": 1.0
+    },
+    {
+     "budget": 192000.0,
+     "test_acc": 1.0
+    },
+    {
+     "budget": 224000.0,
+     "test_acc": 1.0
+    },
+    {
+     "budget": 256000.0,
+     "test_acc": 1.0
+    },
+    {
+     "budget": 288000.0,
+     "test_acc": 1.0
+    },
+    {
+     "budget": 320000.0,
+     "test_acc": 1.0
+    },
+    {
+     "budget": 352000.0,
+     "test_acc": 1.0
+    },
+    {
+     "budget": 384000.0,
+     "test_acc": 0.4736842215061188
+    },
+    {
+     "budget": 416000.0,
+     "test_acc": 1.0
+    },
+    {
+     "budget": 448000.0,
+     "test_acc": 1.0
+    },
+    {
+     "budget": 480000.0,
+     "test_acc": 1.0
+    },
+    {
+     "budget": 512000.0,
+     "test_acc": 1.0
+    },
+    {
+     "budget": 544000.0,
+     "test_acc": 1.0
+    },
+    {
+     "budget": 576000.0,
+     "test_acc": 1.0
+    },
+    {
+     "budget": 608000.0,
+     "test_acc": 1.0
+    },
+    {
+     "budget": 640000.0,
+     "test_acc": 1.0
+    },
+    {
+     "budget": 672000.0,
+     "test_acc": 0.8762446641921997
+    },
+    {
+     "budget": 704000.0,
+     "test_acc": 1.0
+    },
+    {
+     "budget": 736000.0,
+     "test_acc": 1.0
+    },
+    {
+     "budget": 768000.0,
+     "test_acc": 1.0
+    }
+   ]
+  },
+  {
+   "recipe": "wd",
+   "damage": 0.2,
+   "seed": 1,
+   "start_test_acc": 0.28378379344940186,
+   "start_train_acc": 0.30097952485084534,
+   "final_test_acc": 1.0,
+   "final_train_acc": 1.0,
+   "final_all_inputs_acc": 1.0,
+   "history": [
+    {
+     "budget": 0.0,
+     "test_acc": 0.28378379344940186
+    },
+    {
+     "budget": 32000.0,
+     "test_acc": 0.9971550703048706
+    },
+    {
+     "budget": 64000.0,
+     "test_acc": 0.9992887377738953
+    },
+    {
+     "budget": 96000.0,
+     "test_acc": 1.0
+    },
+    {
+     "budget": 128000.0,
+     "test_acc": 1.0
+    },
+    {
+     "budget": 160000.0,
+     "test_acc": 1.0
+    },
+    {
+     "budget": 192000.0,
+     "test_acc": 1.0
+    },
+    {
+     "budget": 224000.0,
+     "test_acc": 1.0
+    },
+    {
+     "budget": 256000.0,
+     "test_acc": 1.0
+    },
+    {
+     "budget": 288000.0,
+     "test_acc": 0.9992887377738953
+    },
+    {
+     "budget": 320000.0,
+     "test_acc": 1.0
+    },
+    {
+     "budget": 352000.0,
+     "test_acc": 1.0
+    },
+    {
+     "budget": 384000.0,
+     "test_acc": 1.0
+    },
+    {
+     "budget": 416000.0,
+     "test_acc": 1.0
+    },
+    {
+     "budget": 448000.0,
+     "test_acc": 1.0
+    },
+    {
+     "budget": 480000.0,
+     "test_acc": 1.0
+    },
+    {
+     "budget": 512000.0,
+     "test_acc": 1.0
+    },
+    {
+     "budget": 544000.0,
+     "test_acc": 1.0
+    },
+    {
+     "budget": 576000.0,
+     "test_acc": 1.0
+    },
+    {
+     "budget": 608000.0,
+     "test_acc": 1.0
+    },
+    {
+     "budget": 640000.0,
+     "test_acc": 1.0
+    },
+    {
+     "budget": 672000.0,
+     "test_acc": 1.0
+    },
+    {
+     "budget": 704000.0,
+     "test_acc": 1.0
+    },
+    {
+     "budget": 736000.0,
+     "test_acc": 1.0
+    },
+    {
+     "budget": 768000.0,
+     "test_acc": 1.0
+    }
+   ]
+  },
+  {
+   "recipe": "wd",
+   "damage": 0.2,
+   "seed": 2,
+   "start_test_acc": 0.2951635718345642,
+   "start_train_acc": 0.28317007422447205,
+   "final_test_acc": 1.0,
+   "final_train_acc": 1.0,
+   "final_all_inputs_acc": 1.0,
+   "history": [
+    {
+     "budget": 0.0,
+     "test_acc": 0.2951635718345642
+    },
+    {
+     "budget": 32000.0,
+     "test_acc": 0.9992887377738953
+    },
+    {
+     "budget": 64000.0,
+     "test_acc": 1.0
+    },
+    {
+     "budget": 96000.0,
+     "test_acc": 1.0
+    },
+    {
+     "budget": 128000.0,
+     "test_acc": 1.0
+    },
+    {
+     "budget": 160000.0,
+     "test_acc": 1.0
+    },
+    {
+     "budget": 192000.0,
+     "test_acc": 1.0
+    },
+    {
+     "budget": 224000.0,
+     "test_acc": 1.0
+    },
+    {
+     "budget": 256000.0,
+     "test_acc": 1.0
+    },
+    {
+     "budget": 288000.0,
+     "test_acc": 1.0
+    },
+    {
+     "budget": 320000.0,
+     "test_acc": 1.0
+    },
+    {
+     "budget": 352000.0,
+     "test_acc": 1.0
+    },
+    {
+     "budget": 384000.0,
+     "test_acc": 1.0
+    },
+    {
+     "budget": 416000.0,
+     "test_acc": 1.0
+    },
+    {
+     "budget": 448000.0,
+     "test_acc": 1.0
+    },
+    {
+     "budget": 480000.0,
+     "test_acc": 1.0
+    },
+    {
+     "budget": 512000.0,
+     "test_acc": 1.0
+    },
+    {
+     "budget": 544000.0,
+     "test_acc": 1.0
+    },
+    {
+     "budget": 576000.0,
+     "test_acc": 1.0
+    },
+    {
+     "budget": 608000.0,
+     "test_acc": 0.6642958521842957
+    },
+    {
+     "budget": 640000.0,
+     "test_acc": 1.0
+    },
+    {
+     "budget": 672000.0,
+     "test_acc": 1.0
+    },
+    {
+     "budget": 704000.0,
+     "test_acc": 0.9992887377738953
+    },
+    {
+     "budget": 736000.0,
+     "test_acc": 1.0
+    },
+    {
+     "budget": 768000.0,
+     "test_acc": 1.0
+    }
+   ]
+  },
+  {
+   "recipe": "wd",
+   "damage": 0.5,
+   "seed": 0,
+   "start_test_acc": 0.0931721180677414,
+   "start_train_acc": 0.08459483832120895,
+   "final_test_acc": 1.0,
+   "final_train_acc": 1.0,
+   "final_all_inputs_acc": 1.0,
+   "history": [
+    {
+     "budget": 0.0,
+     "test_acc": 0.0931721180677414
+    },
+    {
+     "budget": 32000.0,
+     "test_acc": 0.9871976971626282
+    },
+    {
+     "budget": 64000.0,
+     "test_acc": 0.9907538890838623
+    },
+    {
+     "budget": 96000.0,
+     "test_acc": 0.9971550703048706
+    },
+    {
+     "budget": 128000.0,
+     "test_acc": 1.0
+    },
+    {
+     "budget": 160000.0,
+     "test_acc": 1.0
+    },
+    {
+     "budget": 192000.0,
+     "test_acc": 1.0
+    },
+    {
+     "budget": 224000.0,
+     "test_acc": 1.0
+    },
+    {
+     "budget": 256000.0,
+     "test_acc": 1.0
+    },
+    {
+     "budget": 288000.0,
+     "test_acc": 1.0
+    },
+    {
+     "budget": 320000.0,
+     "test_acc": 1.0
+    },
+    {
+     "budget": 352000.0,
+     "test_acc": 1.0
+    },
+    {
+     "budget": 384000.0,
+     "test_acc": 1.0
+    },
+    {
+     "budget": 416000.0,
+     "test_acc": 1.0
+    },
+    {
+     "budget": 448000.0,
+     "test_acc": 1.0
+    },
+    {
+     "budget": 480000.0,
+     "test_acc": 1.0
+    },
+    {
+     "budget": 512000.0,
+     "test_acc": 1.0
+    },
+    {
+     "budget": 544000.0,
+     "test_acc": 1.0
+    },
+    {
+     "budget": 576000.0,
+     "test_acc": 1.0
+    },
+    {
+     "budget": 608000.0,
+     "test_acc": 1.0
+    },
+    {
+     "budget": 640000.0,
+     "test_acc": 1.0
+    },
+    {
+     "budget": 672000.0,
+     "test_acc": 1.0
+    },
+    {
+     "budget": 704000.0,
+     "test_acc": 1.0
+    },
+    {
+     "budget": 736000.0,
+     "test_acc": 1.0
+    },
+    {
+     "budget": 768000.0,
+     "test_acc": 1.0
+    }
+   ]
+  },
+  {
+   "recipe": "wd",
+   "damage": 0.5,
+   "seed": 1,
+   "start_test_acc": 0.08748222142457962,
+   "start_train_acc": 0.09439002722501755,
+   "final_test_acc": 1.0,
+   "final_train_acc": 1.0,
+   "final_all_inputs_acc": 1.0,
+   "history": [
+    {
+     "budget": 0.0,
+     "test_acc": 0.08748222142457962
+    },
+    {
+     "budget": 32000.0,
+     "test_acc": 0.9886202216148376
+    },
+    {
+     "budget": 64000.0,
+     "test_acc": 0.991465151309967
+    },
+    {
+     "budget": 96000.0,
+     "test_acc": 0.9978662729263306
+    },
+    {
+     "budget": 128000.0,
+     "test_acc": 1.0
+    },
+    {
+     "budget": 160000.0,
+     "test_acc": 1.0
+    },
+    {
+     "budget": 192000.0,
+     "test_acc": 1.0
+    },
+    {
+     "budget": 224000.0,
+     "test_acc": 1.0
+    },
+    {
+     "budget": 256000.0,
+     "test_acc": 1.0
+    },
+    {
+     "budget": 288000.0,
+     "test_acc": 1.0
+    },
+    {
+     "budget": 320000.0,
+     "test_acc": 1.0
+    },
+    {
+     "budget": 352000.0,
+     "test_acc": 1.0
+    },
+    {
+     "budget": 384000.0,
+     "test_acc": 1.0
+    },
+    {
+     "budget": 416000.0,
+     "test_acc": 1.0
+    },
+    {
+     "budget": 448000.0,
+     "test_acc": 1.0
+    },
+    {
+     "budget": 480000.0,
+     "test_acc": 1.0
+    },
+    {
+     "budget": 512000.0,
+     "test_acc": 1.0
+    },
+    {
+     "budget": 544000.0,
+     "test_acc": 1.0
+    },
+    {
+     "budget": 576000.0,
+     "test_acc": 1.0
+    },
+    {
+     "budget": 608000.0,
+     "test_acc": 1.0
+    },
+    {
+     "budget": 640000.0,
+     "test_acc": 1.0
+    },
+    {
+     "budget": 672000.0,
+     "test_acc": 1.0
+    },
+    {
+     "budget": 704000.0,
+     "test_acc": 1.0
+    },
+    {
+     "budget": 736000.0,
+     "test_acc": 1.0
+    },
+    {
+     "budget": 768000.0,
+     "test_acc": 1.0
+    }
+   ]
+  },
+  {
+   "recipe": "wd",
+   "damage": 0.5,
+   "seed": 2,
+   "start_test_acc": 0.10384068638086319,
+   "start_train_acc": 0.08459483832120895,
+   "final_test_acc": 1.0,
+   "final_train_acc": 1.0,
+   "final_all_inputs_acc": 1.0,
+   "history": [
+    {
+     "budget": 0.0,
+     "test_acc": 0.10384068638086319
+    },
+    {
+     "budget": 32000.0,
+     "test_acc": 0.9879089593887329
+    },
+    {
+     "budget": 64000.0,
+     "test_acc": 0.9871976971626282
+    },
+    {
+     "budget": 96000.0,
+     "test_acc": 0.9950213432312012
+    },
+    {
+     "budget": 128000.0,
+     "test_acc": 0.9992887377738953
+    },
+    {
+     "budget": 160000.0,
+     "test_acc": 1.0
+    },
+    {
+     "budget": 192000.0,
+     "test_acc": 1.0
+    },
+    {
+     "budget": 224000.0,
+     "test_acc": 1.0
+    },
+    {
+     "budget": 256000.0,
+     "test_acc": 1.0
+    },
+    {
+     "budget": 288000.0,
+     "test_acc": 1.0
+    },
+    {
+     "budget": 320000.0,
+     "test_acc": 1.0
+    },
+    {
+     "budget": 352000.0,
+     "test_acc": 1.0
+    },
+    {
+     "budget": 384000.0,
+     "test_acc": 1.0
+    },
+    {
+     "budget": 416000.0,
+     "test_acc": 1.0
+    },
+    {
+     "budget": 448000.0,
+     "test_acc": 1.0
+    },
+    {
+     "budget": 480000.0,
+     "test_acc": 1.0
+    },
+    {
+     "budget": 512000.0,
+     "test_acc": 1.0
+    },
+    {
+     "budget": 544000.0,
+     "test_acc": 0.9452347159385681
+    },
+    {
+     "budget": 576000.0,
+     "test_acc": 1.0
+    },
+    {
+     "budget": 608000.0,
+     "test_acc": 1.0
+    },
+    {
+     "budget": 640000.0,
+     "test_acc": 1.0
+    },
+    {
+     "budget": 672000.0,
+     "test_acc": 1.0
+    },
+    {
+     "budget": 704000.0,
+     "test_acc": 1.0
+    },
+    {
+     "budget": 736000.0,
+     "test_acc": 1.0
+    },
+    {
+     "budget": 768000.0,
+     "test_acc": 1.0
+    }
+   ]
+  },
+  {
+   "recipe": "wd",
+   "damage": 1.0,
+   "seed": 0,
+   "start_test_acc": 0.051920343190431595,
+   "start_train_acc": 0.048975955694913864,
+   "final_test_acc": 1.0,
+   "final_train_acc": 1.0,
+   "final_all_inputs_acc": 1.0,
+   "history": [
+    {
+     "budget": 0.0,
+     "test_acc": 0.051920343190431595
+    },
+    {
+     "budget": 32000.0,
+     "test_acc": 0.9893314242362976
+    },
+    {
+     "budget": 64000.0,
+     "test_acc": 0.9871976971626282
+    },
+    {
+     "budget": 96000.0,
+     "test_acc": 0.9879089593887329
+    },
+    {
+     "budget": 128000.0,
+     "test_acc": 0.9935988783836365
+    },
+    {
+     "budget": 160000.0,
+     "test_acc": 0.9964438080787659
+    },
+    {
+     "budget": 192000.0,
+     "test_acc": 1.0
+    },
+    {
+     "budget": 224000.0,
+     "test_acc": 1.0
+    },
+    {
+     "budget": 256000.0,
+     "test_acc": 1.0
+    },
+    {
+     "budget": 288000.0,
+     "test_acc": 1.0
+    },
+    {
+     "budget": 320000.0,
+     "test_acc": 0.37695589661598206
+    },
+    {
+     "budget": 352000.0,
+     "test_acc": 1.0
+    },
+    {
+     "budget": 384000.0,
+     "test_acc": 1.0
+    },
+    {
+     "budget": 416000.0,
+     "test_acc": 1.0
+    },
+    {
+     "budget": 448000.0,
+     "test_acc": 1.0
+    },
+    {
+     "budget": 480000.0,
+     "test_acc": 1.0
+    },
+    {
+     "budget": 512000.0,
+     "test_acc": 1.0
+    },
+    {
+     "budget": 544000.0,
+     "test_acc": 1.0
+    },
+    {
+     "budget": 576000.0,
+     "test_acc": 1.0
+    },
+    {
+     "budget": 608000.0,
+     "test_acc": 1.0
+    },
+    {
+     "budget": 640000.0,
+     "test_acc": 1.0
+    },
+    {
+     "budget": 672000.0,
+     "test_acc": 1.0
+    },
+    {
+     "budget": 704000.0,
+     "test_acc": 1.0
+    },
+    {
+     "budget": 736000.0,
+     "test_acc": 1.0
+    },
+    {
+     "budget": 768000.0,
+     "test_acc": 1.0
+    }
+   ]
+  },
+  {
+   "recipe": "wd",
+   "damage": 1.0,
+   "seed": 1,
+   "start_test_acc": 0.04551920294761658,
+   "start_train_acc": 0.05609973147511482,
+   "final_test_acc": 1.0,
+   "final_train_acc": 1.0,
+   "final_all_inputs_acc": 1.0,
+   "history": [
+    {
+     "budget": 0.0,
+     "test_acc": 0.04551920294761658
+    },
+    {
+     "budget": 32000.0,
+     "test_acc": 0.9679943323135376
+    },
+    {
+     "budget": 64000.0,
+     "test_acc": 0.9651493430137634
+    },
+    {
+     "budget": 96000.0,
+     "test_acc": 0.9658606052398682
+    },
+    {
+     "budget": 128000.0,
+     "test_acc": 0.9800853729248047
+    },
+    {
+     "budget": 160000.0,
+     "test_acc": 0.9943100810050964
+    },
+    {
+     "budget": 192000.0,
+     "test_acc": 0.9985775351524353
+    },
+    {
+     "budget": 224000.0,
+     "test_acc": 0.9992887377738953
+    },
+    {
+     "budget": 256000.0,
+     "test_acc": 1.0
+    },
+    {
+     "budget": 288000.0,
+     "test_acc": 1.0
+    },
+    {
+     "budget": 320000.0,
+     "test_acc": 0.18563300371170044
+    },
+    {
+     "budget": 352000.0,
+     "test_acc": 1.0
+    },
+    {
+     "budget": 384000.0,
+     "test_acc": 1.0
+    },
+    {
+     "budget": 416000.0,
+     "test_acc": 1.0
+    },
+    {
+     "budget": 448000.0,
+     "test_acc": 1.0
+    },
+    {
+     "budget": 480000.0,
+     "test_acc": 1.0
+    },
+    {
+     "budget": 512000.0,
+     "test_acc": 1.0
+    },
+    {
+     "budget": 544000.0,
+     "test_acc": 1.0
+    },
+    {
+     "budget": 576000.0,
+     "test_acc": 1.0
+    },
+    {
+     "budget": 608000.0,
+     "test_acc": 1.0
+    },
+    {
+     "budget": 640000.0,
+     "test_acc": 1.0
+    },
+    {
+     "budget": 672000.0,
+     "test_acc": 1.0
+    },
+    {
+     "budget": 704000.0,
+     "test_acc": 0.9985775351524353
+    },
+    {
+     "budget": 736000.0,
+     "test_acc": 1.0
+    },
+    {
+     "budget": 768000.0,
+     "test_acc": 1.0
+    }
+   ]
+  },
+  {
+   "recipe": "wd",
+   "damage": 1.0,
+   "seed": 2,
+   "start_test_acc": 0.050497867166996,
+   "start_train_acc": 0.04630454257130623,
+   "final_test_acc": 1.0,
+   "final_train_acc": 1.0,
+   "final_all_inputs_acc": 1.0,
+   "history": [
+    {
+     "budget": 0.0,
+     "test_acc": 0.050497867166996
+    },
+    {
+     "budget": 32000.0,
+     "test_acc": 0.9850640296936035
+    },
+    {
+     "budget": 64000.0,
+     "test_acc": 0.9843527674674988
+    },
+    {
+     "budget": 96000.0,
+     "test_acc": 0.9850640296936035
+    },
+    {
+     "budget": 128000.0,
+     "test_acc": 0.9943100810050964
+    },
+    {
+     "budget": 160000.0,
+     "test_acc": 0.9985775351524353
+    },
+    {
+     "budget": 192000.0,
+     "test_acc": 1.0
+    },
+    {
+     "budget": 224000.0,
+     "test_acc": 1.0
+    },
+    {
+     "budget": 256000.0,
+     "test_acc": 1.0
+    },
+    {
+     "budget": 288000.0,
+     "test_acc": 1.0
+    },
+    {
+     "budget": 320000.0,
+     "test_acc": 1.0
+    },
+    {
+     "budget": 352000.0,
+     "test_acc": 0.9992887377738953
+    },
+    {
+     "budget": 384000.0,
+     "test_acc": 1.0
+    },
+    {
+     "budget": 416000.0,
+     "test_acc": 1.0
+    },
+    {
+     "budget": 448000.0,
+     "test_acc": 1.0
+    },
+    {
+     "budget": 480000.0,
+     "test_acc": 1.0
+    },
+    {
+     "budget": 512000.0,
+     "test_acc": 1.0
+    },
+    {
+     "budget": 544000.0,
+     "test_acc": 1.0
+    },
+    {
+     "budget": 576000.0,
+     "test_acc": 1.0
+    },
+    {
+     "budget": 608000.0,
+     "test_acc": 1.0
+    },
+    {
+     "budget": 640000.0,
+     "test_acc": 1.0
+    },
+    {
+     "budget": 672000.0,
+     "test_acc": 1.0
+    },
+    {
+     "budget": 704000.0,
+     "test_acc": 1.0
+    },
+    {
+     "budget": 736000.0,
+     "test_acc": 1.0
+    },
+    {
+     "budget": 768000.0,
+     "test_acc": 1.0
+    }
+   ]
+  }
+ ]
+}

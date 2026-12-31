@@ -1,0 +1,266 @@
+{
+ "task": "mod53-add-train0.4-noise0",
+ "arch": "transformer-1l",
+ "n_recipes": 16,
+ "max_budget": 768000,
+ "total_spent": 2305766.9999999846,
+ "predicted_spent": 2304000.0,
+ "rungs": [
+  {
+   "rung": 0,
+   "budget_each": 48000.0,
+   "scores": [
+    [
+     "sampled-09",
+     0.22142857313156128
+    ],
+    [
+     "sampled-13",
+     0.10357142984867096
+    ],
+    [
+     "sampled-14",
+     0.10357142984867096
+    ],
+    [
+     "sampled-01",
+     0.10000000149011612
+    ],
+    [
+     "sampled-10",
+     0.01785714365541935
+    ],
+    [
+     "sampled-00",
+     0.010714286006987095
+    ],
+    [
+     "sampled-03",
+     0.010714286006987095
+    ],
+    [
+     "sampled-08",
+     0.0071428571827709675
+    ],
+    [
+     "sampled-11",
+     0.0071428571827709675
+    ],
+    [
+     "sampled-15",
+     0.0071428571827709675
+    ],
+    [
+     "sampled-04",
+     0.0035714285913854837
+    ],
+    [
+     "sampled-07",
+     0.0035714285913854837
+    ],
+    [
+     "sampled-02",
+     0.0
+    ],
+    [
+     "sampled-05",
+     0.0
+    ],
+    [
+     "sampled-06",
+     0.0
+    ],
+    [
+     "sampled-12",
+     0.0
+    ]
+   ],
+   "kept": [
+    "sampled-09",
+    "sampled-13",
+    "sampled-14",
+    "sampled-01",
+    "sampled-10",
+    "sampled-00",
+    "sampled-03",
+    "sampled-08"
+   ]
+  },
+  {
+   "rung": 1,
+   "budget_each": 96000.0,
+   "scores": [
+    [
+     "sampled-09",
+     1.0
+    ],
+    [
+     "sampled-14",
+     0.3142857253551483
+    ],
+    [
+     "sampled-13",
+     0.30000001192092896
+    ],
+    [
+     "sampled-00",
+     0.2857142984867096
+    ],
+    [
+     "sampled-01",
+     0.2571428716182709
+    ],
+    [
+     "sampled-08",
+     0.19285714626312256
+    ],
+    [
+     "sampled-03",
+     0.13928571343421936
+    ],
+    [
+     "sampled-10",
+     0.0714285746216774
+    ]
+   ],
+   "kept": [
+    "sampled-09",
+    "sampled-14",
+    "sampled-13",
+    "sampled-00"
+   ]
+  },
+  {
+   "rung": 2,
+   "budget_each": 192000.0,
+   "scores": [
+    [
+     "sampled-09",
+     1.0
+    ],
+    [
+     "sampled-13",
+     0.3928571343421936
+    ],
+    [
+     "sampled-00",
+     0.3571428656578064
+    ],
+    [
+     "sampled-14",
+     0.3464285731315613
+    ]
+   ],
+   "kept": [
+    "sampled-09",
+    "sampled-13"
+   ]
+  },
+  {
+   "rung": 3,
+   "budget_each": 384000.0,
+   "scores": [
+    [
+     "sampled-09",
+     1.0
+    ],
+    [
+     "sampled-13",
+     0.49642857909202576
+    ]
+   ],
+   "kept": [
+    "sampled-09"
+   ]
+  },
+  {
+   "rung": 4,
+   "budget_each": 768000.0,
+   "scores": [
+    [
+     "sampled-09",
+     1.0
+    ]
+   ],
+   "kept": [
+    "sampled-09"
+   ]
+  }
+ ],
+ "winner": {
+  "name": "sampled-09",
+  "optimizer": "adamw",
+  "lr": 0.002514786634808653,
+  "weight_decay": 0.21148764905203984,
+  "momentum": 0.9,
+  "betas": [
+   0.9,
+   0.98
+  ],
+  "batch_size": 64,
+  "grad_clip": 0.0,
+  "schedule": "constant",
+  "warmup": 0.1,
+  "label_smoothing": 0.0,
+  "sam_rho": 0.0,
+  "distill_alpha": 0.0,
+  "distill_tau": 2.0,
+  "distill_ema": 0.99,
+  "sampler": "uniform",
+  "uniform_mix": 0.3,
+  "curriculum_start": 0.3,
+  "curriculum_full_at": 0.5,
+  "averaging": "ema",
+  "ema_decay": 0.999,
+  "tail_start": 0.75,
+  "hypergrad": 0.0
+ },
+ "winner_diff_from_plain": {
+  "lr": [
+   0.001,
+   0.002514786634808653
+  ],
+  "weight_decay": [
+   0.0,
+   0.21148764905203984
+  ],
+  "batch_size": [
+   256,
+   64
+  ],
+  "warmup": [
+   0.0,
+   0.1
+  ],
+  "averaging": [
+   "none",
+   "ema"
+  ]
+ },
+ "search_run_final": {
+  "budget": 768000.0,
+  "step": 12000,
+  "lr": 0.002514786634808653,
+  "noisy_share_sampled": 0.0,
+  "train_loss": 2.874582241929602e-05,
+  "train_acc": 1.0,
+  "train_clean_acc": 1.0,
+  "noise_memorised": 0.0,
+  "val_loss": 0.00010574106272542849,
+  "val_acc": 1.0,
+  "test_loss": 0.00014500146789941937,
+  "test_acc": 1.0
+ },
+ "confirm": {
+  "seeds": [
+   0,
+   1,
+   2
+  ],
+  "test_acc": [
+   1.0,
+   1.0,
+   1.0
+  ]
+ }
+}
